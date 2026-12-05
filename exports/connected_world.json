@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-22T18:06:04Z",
+ "generated_at": "2026-12-05T15:00:47Z",
  "kpis": {
   "sources": 11,
-  "source_rows": 859296,
+  "source_rows": 859290,
   "countries": 170,
   "indicators": 27,
   "pairs_tested": 351,
@@ -10,7 +10,7 @@
   "strong_links": 129,
   "strong_links_explained_by_income": 77,
   "share_explained_by_income": 0.5969,
-  "football_matches_rated": 46057.0,
+  "football_matches_rated": 46051.0,
   "football_through": "2026-11-17",
   "olympic_medal_countries": 123
  },
@@ -215,7 +215,7 @@
    "unit": "Elo points",
    "source": "International results (Elo computed here)",
    "countries": 207,
-   "rho_with_income": 0.38215,
+   "rho_with_income": 0.37842,
    "links_beyond_income": 3,
    "links_explained_by_income": 0
   },
@@ -365,8 +365,8 @@
    "a": "ne_trd_gnfs_zs",
    "b": "football_elo",
    "n": 156,
-   "rho": -0.14076,
-   "partial_rho": -0.37092,
+   "rho": -0.14376,
+   "partial_rho": -0.37232,
    "q_partial": 2e-05,
    "beyond": true,
    "income": false
@@ -425,9 +425,9 @@
    "a": "gb_xpd_rsdv_gd_zs",
    "b": "football_elo",
    "n": 125,
-   "rho": 0.48273,
-   "partial_rho": 0.33642,
-   "q_partial": 0.0009,
+   "rho": 0.47705,
+   "partial_rho": 0.33123,
+   "q_partial": 0.00111,
    "beyond": true,
    "income": false
   },
@@ -435,8 +435,8 @@
    "a": "pop",
    "b": "football_elo",
    "n": 169,
-   "rho": 0.29612,
-   "partial_rho": 0.39653,
+   "rho": 0.29197,
+   "partial_rho": 0.39063,
    "q_partial": 0.0,
    "beyond": true,
    "income": false
@@ -5631,15 +5631,15 @@
    "country_name": "Spain",
    "population": 47889958.0,
    "gdp_pcap": 50242.02774,
-   "rating": 2317.85218,
+   "rating": 2318.15725,
    "world_rank": 1,
    "rated_at": "2026-11-15",
    "matches_rated": 763,
-   "change_since_2000": 395.3043,
-   "expected_rating": 1763.66496,
-   "rating_above_expected": 554.18722,
-   "residual_z": 2.20088,
-   "r_squared": 0.24371,
+   "change_since_2000": 395.59365,
+   "expected_rating": 1762.99784,
+   "rating_above_expected": 555.15941,
+   "residual_z": 2.19746,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5649,11 +5649,11 @@
    "country_name": null,
    "population": null,
    "gdp_pcap": null,
-   "rating": 2244.4568,
+   "rating": 2244.3826,
    "world_rank": 2,
    "rated_at": "2026-11-15",
    "matches_rated": 1073,
-   "change_since_2000": 422.09907,
+   "change_since_2000": 422.02936,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -5667,15 +5667,15 @@
    "country_name": "Argentina",
    "population": 45851378.0,
    "gdp_pcap": 28467.05855,
-   "rating": 2227.38538,
+   "rating": 2227.77754,
    "world_rank": 3,
    "rated_at": "2026-11-17",
    "matches_rated": 1058,
-   "change_since_2000": 248.27437,
-   "expected_rating": 1710.03615,
-   "rating_above_expected": 517.34923,
-   "residual_z": 2.05458,
-   "r_squared": 0.24371,
+   "change_since_2000": 248.6242,
+   "expected_rating": 1709.71972,
+   "rating_above_expected": 518.05782,
+   "residual_z": 2.0506,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5685,15 +5685,15 @@
    "country_name": "France",
    "population": 66650804.0,
    "gdp_pcap": 56112.81238,
-   "rating": 2131.69539,
+   "rating": 2131.68477,
    "world_rank": 4,
    "rated_at": "2026-11-15",
    "matches_rated": 893,
-   "change_since_2000": 41.5243,
-   "expected_rating": 1795.56495,
-   "rating_above_expected": 336.13045,
-   "residual_z": 1.3349,
-   "r_squared": 0.24371,
+   "change_since_2000": 41.48228,
+   "expected_rating": 1794.8254,
+   "rating_above_expected": 336.85938,
+   "residual_z": 1.33337,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5703,15 +5703,15 @@
    "country_name": "Colombia",
    "population": 53425635.0,
    "gdp_pcap": 19301.99344,
-   "rating": 2061.96673,
+   "rating": 2061.99494,
    "world_rank": 5,
    "rated_at": "2026-11-17",
    "matches_rated": 643,
-   "change_since_2000": 310.83856,
-   "expected_rating": 1685.5308,
-   "rating_above_expected": 376.43593,
-   "residual_z": 1.49497,
-   "r_squared": 0.24371,
+   "change_since_2000": 310.77473,
+   "expected_rating": 1685.45182,
+   "rating_above_expected": 376.54312,
+   "residual_z": 1.49045,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5721,15 +5721,15 @@
    "country_name": "Portugal",
    "population": 10411834.0,
    "gdp_pcap": 43664.4989,
-   "rating": 2061.03348,
+   "rating": 2061.22756,
    "world_rank": 6,
    "rated_at": "2026-11-17",
    "matches_rated": 689,
-   "change_since_2000": 77.47688,
-   "expected_rating": 1649.43092,
-   "rating_above_expected": 411.60256,
-   "residual_z": 1.63463,
-   "r_squared": 0.24371,
+   "change_since_2000": 77.65476,
+   "expected_rating": 1648.87027,
+   "rating_above_expected": 412.35729,
+   "residual_z": 1.63221,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5739,15 +5739,15 @@
    "country_name": "Brazil",
    "population": 212812405.0,
    "gdp_pcap": 20500.23168,
-   "rating": 2059.8642,
+   "rating": 2059.8383,
    "world_rank": 7,
    "rated_at": "2026-11-17",
    "matches_rated": 1025,
-   "change_since_2000": 46.65662,
-   "expected_rating": 1783.02623,
-   "rating_above_expected": 276.83797,
-   "residual_z": 1.09943,
-   "r_squared": 0.24371,
+   "change_since_2000": 46.56847,
+   "expected_rating": 1782.89203,
+   "rating_above_expected": 276.94626,
+   "residual_z": 1.09622,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5757,15 +5757,15 @@
    "country_name": "Belgium",
    "population": 11758603.0,
    "gdp_pcap": 65096.12262,
-   "rating": 2059.63497,
+   "rating": 2059.6622,
    "world_rank": 8,
    "rated_at": "2026-11-15",
    "matches_rated": 835,
-   "change_since_2000": 298.85171,
-   "expected_rating": 1693.19687,
-   "rating_above_expected": 366.4381,
-   "residual_z": 1.45526,
-   "r_squared": 0.24371,
+   "change_since_2000": 298.85561,
+   "expected_rating": 1692.38853,
+   "rating_above_expected": 367.27368,
+   "residual_z": 1.45376,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5775,15 +5775,15 @@
    "country_name": "Switzerland",
    "population": 8967407.0,
    "gdp_pcap": 84310.9311,
-   "rating": 2039.8393,
+   "rating": 2039.26177,
    "world_rank": 9,
    "rated_at": "2026-11-16",
    "matches_rated": 854,
-   "change_since_2000": 347.85934,
-   "expected_rating": 1698.23182,
-   "rating_above_expected": 341.60747,
-   "residual_z": 1.35665,
-   "r_squared": 0.24371,
+   "change_since_2000": 347.2559,
+   "expected_rating": 1697.26762,
+   "rating_above_expected": 341.99415,
+   "residual_z": 1.3537,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5793,15 +5793,15 @@
    "country_name": "Germany",
    "population": 84075075.0,
    "gdp_pcap": 64355.00745,
-   "rating": 2020.30448,
+   "rating": 2020.25166,
    "world_rank": 10,
    "rated_at": "2026-11-16",
    "matches_rated": 996,
-   "change_since_2000": 165.55422,
-   "expected_rating": 1823.28187,
-   "rating_above_expected": 197.02262,
-   "residual_z": 0.78245,
-   "r_squared": 0.24371,
+   "change_since_2000": 165.45884,
+   "expected_rating": 1822.45481,
+   "rating_above_expected": 197.79685,
+   "residual_z": 0.78293,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5811,15 +5811,15 @@
    "country_name": "Morocco",
    "population": 38430770.0,
    "gdp_pcap": 9582.50716,
-   "rating": 2019.627,
+   "rating": 2019.8359,
    "world_rank": 11,
    "rated_at": "2026-11-17",
-   "matches_rated": 619,
-   "change_since_2000": 296.46939,
-   "expected_rating": 1601.04304,
-   "rating_above_expected": 418.58396,
-   "residual_z": 1.66235,
-   "r_squared": 0.24371,
+   "matches_rated": 618,
+   "change_since_2000": 296.79128,
+   "expected_rating": 1601.39996,
+   "rating_above_expected": 418.43595,
+   "residual_z": 1.65627,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5829,15 +5829,15 @@
    "country_name": "Netherlands",
    "population": 18346819.0,
    "gdp_pcap": 73384.1408,
-   "rating": 2017.28189,
+   "rating": 2017.11943,
    "world_rank": 12,
    "rated_at": "2026-11-16",
    "matches_rated": 862,
-   "change_since_2000": 49.24988,
-   "expected_rating": 1733.54871,
-   "rating_above_expected": 283.73318,
-   "residual_z": 1.12681,
-   "r_squared": 0.24371,
+   "change_since_2000": 49.05245,
+   "expected_rating": 1732.66068,
+   "rating_above_expected": 284.45875,
+   "residual_z": 1.12596,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5847,15 +5847,15 @@
    "country_name": "Norway",
    "population": 5623071.0,
    "gdp_pcap": 94895.85433,
-   "rating": 1994.61302,
+   "rating": 1994.69888,
    "world_rank": 13,
    "rated_at": "2026-11-17",
    "matches_rated": 854,
-   "change_since_2000": 226.5992,
-   "expected_rating": 1677.68629,
-   "rating_above_expected": 316.92673,
-   "residual_z": 1.25863,
-   "r_squared": 0.24371,
+   "change_since_2000": 226.65413,
+   "expected_rating": 1676.65531,
+   "rating_above_expected": 318.04357,
+   "residual_z": 1.2589,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5865,15 +5865,15 @@
    "country_name": "Italy",
    "population": 59146260.0,
    "gdp_pcap": 54773.81941,
-   "rating": 1981.09008,
+   "rating": 1981.04171,
    "world_rank": 14,
    "rated_at": "2026-11-15",
    "matches_rated": 852,
-   "change_since_2000": -3.18497,
-   "expected_rating": 1785.44678,
-   "rating_above_expected": 195.6433,
-   "residual_z": 0.77697,
-   "r_squared": 0.24371,
+   "change_since_2000": -3.25648,
+   "expected_rating": 1784.72367,
+   "rating_above_expected": 196.31804,
+   "residual_z": 0.77708,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5883,15 +5883,15 @@
    "country_name": "Japan",
    "population": 123103479.0,
    "gdp_pcap": 47815.39888,
-   "rating": 1965.91027,
+   "rating": 1965.87518,
    "world_rank": 15,
    "rated_at": "2026-11-17",
    "matches_rated": 783,
-   "change_since_2000": 124.15606,
-   "expected_rating": 1822.16931,
-   "rating_above_expected": 143.74096,
-   "residual_z": 0.57085,
-   "r_squared": 0.24371,
+   "change_since_2000": 123.95425,
+   "expected_rating": 1821.52033,
+   "rating_above_expected": 144.35485,
+   "residual_z": 0.57139,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5901,15 +5901,15 @@
    "country_name": "Uruguay",
    "population": 3384688.0,
    "gdp_pcap": 33757.56245,
-   "rating": 1956.393,
+   "rating": 1957.74722,
    "world_rank": 16,
    "rated_at": "2026-11-17",
    "matches_rated": 961,
-   "change_since_2000": 215.79526,
-   "expected_rating": 1551.55972,
-   "rating_above_expected": 404.83329,
-   "residual_z": 1.60774,
-   "r_squared": 0.24371,
+   "change_since_2000": 217.10021,
+   "expected_rating": 1551.17237,
+   "rating_above_expected": 406.57484,
+   "residual_z": 1.60933,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5919,15 +5919,15 @@
    "country_name": "Denmark",
    "population": 6002507.0,
    "gdp_pcap": 77336.97179,
-   "rating": 1946.56337,
+   "rating": 1946.64465,
    "world_rank": 17,
    "rated_at": "2026-11-17",
    "matches_rated": 852,
-   "change_since_2000": 160.58672,
-   "expected_rating": 1663.76774,
-   "rating_above_expected": 282.79563,
-   "residual_z": 1.12309,
-   "r_squared": 0.24371,
+   "change_since_2000": 160.62857,
+   "expected_rating": 1662.862,
+   "rating_above_expected": 283.78265,
+   "residual_z": 1.12328,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5937,15 +5937,15 @@
    "country_name": "Ecuador",
    "population": 18289896.0,
    "gdp_pcap": 14442.50999,
-   "rating": 1938.74578,
+   "rating": 1938.58066,
    "world_rank": 18,
    "rated_at": "2026-11-17",
    "matches_rated": 595,
-   "change_since_2000": 256.55129,
-   "expected_rating": 1588.18787,
-   "rating_above_expected": 350.55791,
-   "residual_z": 1.39219,
-   "r_squared": 0.24371,
+   "change_since_2000": 256.33009,
+   "expected_rating": 1588.30168,
+   "rating_above_expected": 350.27898,
+   "residual_z": 1.38649,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5955,15 +5955,15 @@
    "country_name": "Paraguay",
    "population": 7013078.0,
    "gdp_pcap": 17153.71862,
-   "rating": 1933.27975,
+   "rating": 1933.18123,
    "world_rank": 19,
    "rated_at": "2026-11-17",
    "matches_rated": 787,
-   "change_since_2000": 85.03251,
-   "expected_rating": 1539.66216,
-   "rating_above_expected": 393.61759,
-   "residual_z": 1.5632,
-   "r_squared": 0.24371,
+   "change_since_2000": 84.88433,
+   "expected_rating": 1539.6825,
+   "rating_above_expected": 393.49873,
+   "residual_z": 1.55757,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5973,15 +5973,15 @@
    "country_name": "Mexico",
    "population": 131946900.0,
    "gdp_pcap": 22374.76858,
-   "rating": 1925.19081,
+   "rating": 1925.27043,
    "world_rank": 20,
    "rated_at": "2026-11-17",
-   "matches_rated": 986,
-   "change_since_2000": 75.3555,
-   "expected_rating": 1758.98032,
-   "rating_above_expected": 166.21049,
-   "residual_z": 0.66008,
-   "r_squared": 0.24371,
+   "matches_rated": 985,
+   "change_since_2000": 75.36651,
+   "expected_rating": 1758.79846,
+   "rating_above_expected": 166.47196,
+   "residual_z": 0.65894,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -5991,15 +5991,15 @@
    "country_name": "Croatia",
    "population": 3848160.0,
    "gdp_pcap": 45156.1289,
-   "rating": 1915.6867,
+   "rating": 1915.45147,
    "world_rank": 21,
    "rated_at": "2026-11-15",
    "matches_rated": 406,
-   "change_since_2000": 61.7169,
-   "expected_rating": 1586.09122,
-   "rating_above_expected": 329.59548,
-   "residual_z": 1.30895,
-   "r_squared": 0.24371,
+   "change_since_2000": 61.44701,
+   "expected_rating": 1585.5229,
+   "rating_above_expected": 329.92857,
+   "residual_z": 1.30594,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6009,15 +6009,15 @@
    "country_name": "Austria",
    "population": 9113574.0,
    "gdp_pcap": 64665.01876,
-   "rating": 1895.85455,
+   "rating": 1896.07889,
    "world_rank": 22,
    "rated_at": "2026-11-17",
    "matches_rated": 809,
-   "change_since_2000": 193.7094,
-   "expected_rating": 1675.61996,
-   "rating_above_expected": 220.2346,
-   "residual_z": 0.87463,
-   "r_squared": 0.24371,
+   "change_since_2000": 193.92686,
+   "expected_rating": 1674.81904,
+   "rating_above_expected": 221.25985,
+   "residual_z": 0.8758,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6027,15 +6027,15 @@
    "country_name": "USA",
    "population": 347275807.0,
    "gdp_pcap": 78388.58461,
-   "rating": 1893.50971,
+   "rating": 1893.44589,
    "world_rank": 23,
    "rated_at": "2026-11-17",
    "matches_rated": 791,
-   "change_since_2000": 61.52504,
-   "expected_rating": 1935.43269,
-   "rating_above_expected": -41.92298,
-   "residual_z": -0.16649,
-   "r_squared": 0.24371,
+   "change_since_2000": 61.3852,
+   "expected_rating": 1934.46548,
+   "rating_above_expected": -41.01959,
+   "residual_z": -0.16237,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6045,15 +6045,15 @@
    "country_name": "Senegal",
    "population": 18931966.0,
    "gdp_pcap": 4871.28026,
-   "rating": 1875.74531,
+   "rating": 1876.29707,
    "world_rank": 24,
    "rated_at": "2026-11-16",
    "matches_rated": 647,
-   "change_since_2000": 311.35979,
-   "expected_rating": 1493.43871,
-   "rating_above_expected": 382.3066,
-   "residual_z": 1.51828,
-   "r_squared": 0.24371,
+   "change_since_2000": 310.50006,
+   "expected_rating": 1494.22187,
+   "rating_above_expected": 382.0752,
+   "residual_z": 1.51235,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6063,15 +6063,15 @@
    "country_name": "Australia",
    "population": 26974026.0,
    "gdp_pcap": 61942.61476,
-   "rating": 1870.24068,
+   "rating": 1870.38993,
    "world_rank": 25,
    "rated_at": "2026-11-17",
    "matches_rated": 578,
-   "change_since_2000": 25.68807,
-   "expected_rating": 1744.10091,
-   "rating_above_expected": 126.13977,
-   "residual_z": 0.50095,
-   "r_squared": 0.24371,
+   "change_since_2000": 25.71345,
+   "expected_rating": 1743.31229,
+   "rating_above_expected": 127.07764,
+   "residual_z": 0.50301,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6081,15 +6081,15 @@
    "country_name": "Russia",
    "population": 143997393.0,
    "gdp_pcap": 40870.61672,
-   "rating": 1864.27448,
+   "rating": 1864.11271,
    "world_rank": 26,
    "rated_at": "2026-11-17",
    "matches_rated": 711,
-   "change_since_2000": 59.65742,
-   "expected_rating": 1818.60409,
-   "rating_above_expected": 45.67039,
-   "residual_z": 0.18137,
-   "r_squared": 0.24371,
+   "change_since_2000": 59.47354,
+   "expected_rating": 1818.04979,
+   "rating_above_expected": 46.06292,
+   "residual_z": 0.18233,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6099,15 +6099,15 @@
    "country_name": "Canada",
    "population": 40126723.0,
    "gdp_pcap": 58422.42505,
-   "rating": 1860.63915,
+   "rating": 1860.57526,
    "world_rank": 27,
    "rated_at": "2026-11-16",
    "matches_rated": 464,
-   "change_since_2000": 189.25945,
-   "expected_rating": 1765.34728,
-   "rating_above_expected": 95.29187,
-   "residual_z": 0.37844,
-   "r_squared": 0.24371,
+   "change_since_2000": 189.12338,
+   "expected_rating": 1764.58952,
+   "rating_above_expected": 95.98574,
+   "residual_z": 0.37994,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6117,15 +6117,15 @@
    "country_name": "Iran",
    "population": 92417681.0,
    "gdp_pcap": 16539.72286,
-   "rating": 1857.00103,
+   "rating": 1857.66932,
    "world_rank": 28,
    "rated_at": "2026-11-17",
    "matches_rated": 617,
-   "change_since_2000": 69.3144,
-   "expected_rating": 1708.26524,
-   "rating_above_expected": 148.73579,
-   "residual_z": 0.59068,
-   "r_squared": 0.24371,
+   "change_since_2000": 69.88906,
+   "expected_rating": 1708.27427,
+   "rating_above_expected": 149.39505,
+   "residual_z": 0.59134,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6135,15 +6135,15 @@
    "country_name": "Greece",
    "population": 9938844.0,
    "gdp_pcap": 39621.40673,
-   "rating": 1852.13589,
+   "rating": 1851.91752,
    "world_rank": 29,
    "rated_at": "2026-11-16",
    "matches_rated": 611,
-   "change_since_2000": 176.95032,
-   "expected_rating": 1637.65571,
-   "rating_above_expected": 214.48018,
-   "residual_z": 0.85178,
-   "r_squared": 0.24371,
+   "change_since_2000": 176.71324,
+   "expected_rating": 1637.15555,
+   "rating_above_expected": 214.76197,
+   "residual_z": 0.85008,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6153,15 +6153,15 @@
    "country_name": "Sweden",
    "population": 10656633.0,
    "gdp_pcap": 65596.66352,
-   "rating": 1841.01532,
+   "rating": 1841.54341,
    "world_rank": 30,
    "rated_at": "2026-11-17",
    "matches_rated": 1079,
-   "change_since_2000": 41.57651,
-   "expected_rating": 1687.32241,
-   "rating_above_expected": 153.69292,
-   "residual_z": 0.61037,
-   "r_squared": 0.24371,
+   "change_since_2000": 42.09058,
+   "expected_rating": 1686.51062,
+   "rating_above_expected": 155.03278,
+   "residual_z": 0.61366,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6171,15 +6171,15 @@
    "country_name": "Cote d'Ivoire",
    "population": 32711547.0,
    "gdp_pcap": 7143.2159,
-   "rating": 1828.06775,
+   "rating": 1828.76841,
    "world_rank": 31,
    "rated_at": "2026-11-17",
    "matches_rated": 645,
-   "change_since_2000": 145.31873,
-   "expected_rating": 1564.07074,
-   "rating_above_expected": 263.99701,
-   "residual_z": 1.04843,
-   "r_squared": 0.24371,
+   "change_since_2000": 145.79814,
+   "expected_rating": 1564.61082,
+   "rating_above_expected": 264.15759,
+   "residual_z": 1.0456,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6189,15 +6189,15 @@
    "country_name": "South Korea",
    "population": 51667029.0,
    "gdp_pcap": 54667.24252,
-   "rating": 1826.89513,
+   "rating": 1826.54951,
    "world_rank": 32,
    "rated_at": "2026-11-17",
    "matches_rated": 986,
-   "change_since_2000": 10.98602,
-   "expected_rating": 1776.26231,
-   "rating_above_expected": 50.63282,
-   "residual_z": 0.20108,
-   "r_squared": 0.24371,
+   "change_since_2000": 10.49215,
+   "expected_rating": 1775.54218,
+   "rating_above_expected": 51.00733,
+   "residual_z": 0.2019,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6207,15 +6207,15 @@
    "country_name": "Egypt",
    "population": 118365995.0,
    "gdp_pcap": 17541.37397,
-   "rating": 1812.85376,
+   "rating": 1813.44409,
    "world_rank": 33,
    "rated_at": "2026-11-17",
    "matches_rated": 752,
-   "change_since_2000": 55.91101,
-   "expected_rating": 1730.00886,
-   "rating_above_expected": 82.8449,
-   "residual_z": 0.32901,
-   "r_squared": 0.24371,
+   "change_since_2000": 55.08705,
+   "expected_rating": 1729.97841,
+   "rating_above_expected": 83.46568,
+   "residual_z": 0.33038,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6225,15 +6225,15 @@
    "country_name": "Turkey",
    "population": 87685426.0,
    "gdp_pcap": 36992.96579,
-   "rating": 1810.0077,
+   "rating": 1809.8779,
    "world_rank": 34,
    "rated_at": "2026-11-15",
    "matches_rated": 630,
-   "change_since_2000": 86.07777,
-   "expected_rating": 1776.64206,
-   "rating_above_expected": 33.36564,
-   "residual_z": 0.13251,
-   "r_squared": 0.24371,
+   "change_since_2000": 85.94091,
+   "expected_rating": 1776.15569,
+   "rating_above_expected": 33.72221,
+   "residual_z": 0.13348,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6243,15 +6243,15 @@
    "country_name": "Nigeria",
    "population": 237527782.0,
    "gdp_pcap": 5848.08157,
-   "rating": 1808.2439,
+   "rating": 1809.36433,
    "world_rank": 35,
    "rated_at": "2026-11-17",
    "matches_rated": 662,
-   "change_since_2000": 48.57043,
-   "expected_rating": 1678.34305,
-   "rating_above_expected": 129.90085,
-   "residual_z": 0.51588,
-   "r_squared": 0.24371,
+   "change_since_2000": 50.47649,
+   "expected_rating": 1678.98045,
+   "rating_above_expected": 130.38388,
+   "residual_z": 0.51609,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6261,15 +6261,15 @@
    "country_name": "Venezuela",
    "population": 28516896.0,
    "gdp_pcap": 8899.072,
-   "rating": 1804.801,
+   "rating": 1804.69182,
    "world_rank": 36,
    "rated_at": "2026-11-17",
    "matches_rated": 456,
-   "change_since_2000": 430.78855,
-   "expected_rating": 1574.55023,
-   "rating_above_expected": 230.25078,
-   "residual_z": 0.91441,
-   "r_squared": 0.24371,
+   "change_since_2000": 430.66839,
+   "expected_rating": 1574.95665,
+   "rating_above_expected": 229.73517,
+   "residual_z": 0.90935,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6279,15 +6279,15 @@
    "country_name": "Chile",
    "population": 19859921.0,
    "gdp_pcap": 31425.36958,
-   "rating": 1804.39484,
+   "rating": 1804.12707,
    "world_rank": 37,
    "rated_at": "2026-11-17",
    "matches_rated": 831,
-   "change_since_2000": 103.28765,
-   "expected_rating": 1663.09912,
-   "rating_above_expected": 141.29572,
-   "residual_z": 0.56114,
-   "r_squared": 0.24371,
+   "change_since_2000": 102.96924,
+   "expected_rating": 1662.73272,
+   "rating_above_expected": 141.39435,
+   "residual_z": 0.55967,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6297,15 +6297,15 @@
    "country_name": "Slovenia",
    "population": 2117072.0,
    "gdp_pcap": 50558.74404,
-   "rating": 1803.20694,
+   "rating": 1801.80186,
    "world_rank": 38,
    "rated_at": "2026-11-16",
    "matches_rated": 323,
-   "change_since_2000": 171.00464,
-   "expected_rating": 1556.35555,
-   "rating_above_expected": 246.85139,
-   "residual_z": 0.98034,
-   "r_squared": 0.24371,
+   "change_since_2000": 169.55406,
+   "expected_rating": 1555.72541,
+   "rating_above_expected": 246.07645,
+   "residual_z": 0.97403,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6315,15 +6315,15 @@
    "country_name": "Hungary",
    "population": 9632287.0,
    "gdp_pcap": 42498.58738,
-   "rating": 1795.79324,
+   "rating": 1795.74103,
    "world_rank": 39,
    "rated_at": "2026-11-17",
    "matches_rated": 923,
-   "change_since_2000": 151.86954,
-   "expected_rating": 1641.82736,
-   "rating_above_expected": 153.96588,
-   "residual_z": 0.61146,
-   "r_squared": 0.24371,
+   "change_since_2000": 151.79249,
+   "expected_rating": 1641.28441,
+   "rating_above_expected": 154.45662,
+   "residual_z": 0.61138,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6333,15 +6333,15 @@
    "country_name": "Algeria",
    "population": 47435312.0,
    "gdp_pcap": 16189.46985,
-   "rating": 1787.00822,
+   "rating": 1787.59976,
    "world_rank": 40,
    "rated_at": "2026-11-17",
    "matches_rated": 617,
-   "change_since_2000": 161.35582,
-   "expected_rating": 1661.90212,
-   "rating_above_expected": 125.10609,
-   "residual_z": 0.49684,
-   "r_squared": 0.24371,
+   "change_since_2000": 161.84274,
+   "expected_rating": 1661.93308,
+   "rating_above_expected": 125.66668,
+   "residual_z": 0.49742,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6351,15 +6351,15 @@
    "country_name": "Ireland",
    "population": 5308039.0,
    "gdp_pcap": 119406.2256,
-   "rating": 1780.3122,
+   "rating": 1779.05388,
    "world_rank": 41,
    "rated_at": "2026-11-17",
    "matches_rated": 625,
-   "change_since_2000": -3.70598,
-   "expected_rating": 1694.3595,
-   "rating_above_expected": 85.9527,
-   "residual_z": 0.34135,
-   "r_squared": 0.24371,
+   "change_since_2000": -5.00792,
+   "expected_rating": 1693.18768,
+   "rating_above_expected": 85.8662,
+   "residual_z": 0.33988,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6369,11 +6369,11 @@
    "country_name": null,
    "population": null,
    "gdp_pcap": null,
-   "rating": 1778.53461,
+   "rating": 1778.22459,
    "world_rank": 42,
    "rated_at": "2026-11-16",
    "matches_rated": 837,
-   "change_since_2000": 45.90932,
+   "change_since_2000": 45.56024,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -6387,15 +6387,15 @@
    "country_name": "Congo, Dem. Rep.",
    "population": 112832473.0,
    "gdp_pcap": 1565.63762,
-   "rating": 1774.37089,
+   "rating": 1777.39956,
    "world_rank": 43,
    "rated_at": "2026-11-17",
    "matches_rated": 531,
-   "change_since_2000": 207.37171,
-   "expected_rating": 1511.05434,
-   "rating_above_expected": 263.31655,
-   "residual_z": 1.04573,
-   "r_squared": 0.24371,
+   "change_since_2000": 211.35876,
+   "expected_rating": 1512.51365,
+   "rating_above_expected": 264.88591,
+   "residual_z": 1.04849,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6405,15 +6405,15 @@
    "country_name": "Ukraine",
    "population": 38980376.0,
    "gdp_pcap": 15014.25715,
-   "rating": 1772.32458,
+   "rating": 1772.00135,
    "world_rank": 44,
    "rated_at": "2026-11-17",
    "matches_rated": 344,
-   "change_since_2000": 68.0106,
-   "expected_rating": 1642.08887,
-   "rating_above_expected": 130.23571,
-   "residual_z": 0.51721,
-   "r_squared": 0.24371,
+   "change_since_2000": 67.69448,
+   "expected_rating": 1642.16884,
+   "rating_above_expected": 129.8325,
+   "residual_z": 0.51391,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6423,15 +6423,15 @@
    "country_name": "Mali",
    "population": 25198821.0,
    "gdp_pcap": 3038.49667,
-   "rating": 1763.83072,
+   "rating": 1759.77377,
    "world_rank": 45,
    "rated_at": "2026-11-17",
    "matches_rated": 572,
-   "change_since_2000": 243.43557,
-   "expected_rating": 1470.34952,
-   "rating_above_expected": 293.4812,
-   "residual_z": 1.16552,
-   "r_squared": 0.24371,
+   "change_since_2000": 239.36324,
+   "expected_rating": 1471.41982,
+   "rating_above_expected": 288.35394,
+   "residual_z": 1.14138,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6441,15 +6441,15 @@
    "country_name": "Peru",
    "population": 34576665.0,
    "gdp_pcap": 16370.68024,
-   "rating": 1756.69241,
+   "rating": 1756.39231,
    "world_rank": 46,
    "rated_at": "2026-11-13",
    "matches_rated": 714,
-   "change_since_2000": 108.89169,
-   "expected_rating": 1641.82238,
-   "rating_above_expected": 114.87003,
-   "residual_z": 0.45619,
-   "r_squared": 0.24371,
+   "change_since_2000": 108.50176,
+   "expected_rating": 1641.85062,
+   "rating_above_expected": 114.5417,
+   "residual_z": 0.45338,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6459,15 +6459,15 @@
    "country_name": "Panama",
    "population": 4571189.0,
    "gdp_pcap": 38412.09464,
-   "rating": 1752.5106,
+   "rating": 1752.50321,
    "world_rank": 47,
    "rated_at": "2026-11-15",
    "matches_rated": 535,
-   "change_since_2000": 305.31558,
-   "expected_rating": 1583.12279,
-   "rating_above_expected": 169.3878,
-   "residual_z": 0.6727,
-   "r_squared": 0.24371,
+   "change_since_2000": 305.22437,
+   "expected_rating": 1582.65191,
+   "rating_above_expected": 169.8513,
+   "residual_z": 0.67231,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6477,11 +6477,11 @@
    "country_name": null,
    "population": null,
    "gdp_pcap": null,
-   "rating": 1748.20281,
+   "rating": 1748.42273,
    "world_rank": 48,
    "rated_at": "2026-11-17",
    "matches_rated": 704,
-   "change_since_2000": 254.26246,
+   "change_since_2000": 254.4563,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -6495,15 +6495,15 @@
    "country_name": "Cameroon",
    "population": 29879337.0,
    "gdp_pcap": 5107.23253,
-   "rating": 1743.31574,
+   "rating": 1743.5871,
    "world_rank": 49,
    "rated_at": "2026-11-16",
    "matches_rated": 616,
-   "change_since_2000": -71.37241,
-   "expected_rating": 1528.07558,
-   "rating_above_expected": 215.24016,
-   "residual_z": 0.8548,
-   "r_squared": 0.24371,
+   "change_since_2000": -71.28537,
+   "expected_rating": 1528.82361,
+   "rating_above_expected": 214.76349,
+   "residual_z": 0.85009,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6513,15 +6513,15 @@
    "country_name": "Uzbekistan",
    "population": 37053428.0,
    "gdp_pcap": 11127.00974,
-   "rating": 1740.40166,
+   "rating": 1741.13257,
    "world_rank": 50,
    "rated_at": "2026-11-17",
    "matches_rated": 365,
-   "change_since_2000": 207.81069,
-   "expected_rating": 1611.95458,
-   "rating_above_expected": 128.44708,
-   "residual_z": 0.51011,
-   "r_squared": 0.24371,
+   "change_since_2000": 208.38536,
+   "expected_rating": 1612.21988,
+   "rating_above_expected": 128.91269,
+   "residual_z": 0.51027,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6531,15 +6531,15 @@
    "country_name": "Bosnia and Herzegovina",
    "population": 3140095.0,
    "gdp_pcap": 21620.74836,
-   "rating": 1732.3994,
+   "rating": 1734.39318,
    "world_rank": 51,
    "rated_at": "2026-11-17",
    "matches_rated": 293,
-   "change_since_2000": 209.51353,
-   "expected_rating": 1506.77445,
-   "rating_above_expected": 225.62495,
-   "residual_z": 0.89604,
-   "r_squared": 0.24371,
+   "change_since_2000": 211.4954,
+   "expected_rating": 1506.66268,
+   "rating_above_expected": 227.7305,
+   "residual_z": 0.90141,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6549,15 +6549,15 @@
    "country_name": "Saudi Arabia",
    "population": 34566328.0,
    "gdp_pcap": 64965.70305,
-   "rating": 1730.71898,
+   "rating": 1733.39958,
    "world_rank": 52,
    "rated_at": "2026-11-17",
-   "matches_rated": 749,
-   "change_since_2000": -19.23195,
-   "expected_rating": 1764.88536,
-   "rating_above_expected": -34.16638,
-   "residual_z": -0.13569,
-   "r_squared": 0.24371,
+   "matches_rated": 748,
+   "change_since_2000": -17.14088,
+   "expected_rating": 1764.06413,
+   "rating_above_expected": -30.66455,
+   "residual_z": -0.12138,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6567,16 +6567,52 @@
    "country_name": "Jordan",
    "population": 11520684.0,
    "gdp_pcap": 9977.12098,
-   "rating": 1726.02532,
+   "rating": 1731.15293,
    "world_rank": 53,
    "rated_at": "2026-11-17",
    "matches_rated": 496,
-   "change_since_2000": 197.7524,
-   "expected_rating": 1524.35327,
-   "rating_above_expected": 201.67205,
-   "residual_z": 0.80091,
-   "r_squared": 0.24371,
+   "change_since_2000": 202.80726,
+   "expected_rating": 1524.7011,
+   "rating_above_expected": 206.45184,
+   "residual_z": 0.81719,
+   "r_squared": 0.24119,
    "n_countries": 174
+  },
+  {
+   "team": "Poland",
+   "team_code": "POL",
+   "iso3": "POL",
+   "country_name": "Poland",
+   "population": 38140910.0,
+   "gdp_pcap": 47891.51537,
+   "rating": 1720.30567,
+   "world_rank": 54,
+   "rated_at": "2026-11-17",
+   "matches_rated": 836,
+   "change_since_2000": -10.59862,
+   "expected_rating": 1743.58126,
+   "rating_above_expected": -23.27559,
+   "residual_z": -0.09213,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Wales",
+   "team_code": "GB-WLS",
+   "iso3": null,
+   "country_name": null,
+   "population": null,
+   "gdp_pcap": null,
+   "rating": 1717.14062,
+   "world_rank": 55,
+   "rated_at": "2026-11-17",
+   "matches_rated": 708,
+   "change_since_2000": 184.6706,
+   "expected_rating": null,
+   "rating_above_expected": null,
+   "residual_z": null,
+   "r_squared": null,
+   "n_countries": null
   },
   {
    "team": "Kosovo",
@@ -6585,8 +6621,8 @@
    "country_name": "Kosovo",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1725.11434,
-   "world_rank": 54,
+   "rating": 1716.79529,
+   "world_rank": 56,
    "rated_at": "2026-11-17",
    "matches_rated": 109,
    "change_since_2000": null,
@@ -6597,40 +6633,22 @@
    "n_countries": null
   },
   {
-   "team": "Poland",
-   "team_code": "POL",
-   "iso3": "POL",
-   "country_name": "Poland",
-   "population": 38140910.0,
-   "gdp_pcap": 47891.51537,
-   "rating": 1718.66783,
-   "world_rank": 55,
-   "rated_at": "2026-11-17",
-   "matches_rated": 837,
-   "change_since_2000": -12.43274,
-   "expected_rating": 1744.21586,
-   "rating_above_expected": -25.54804,
-   "residual_z": -0.10146,
-   "r_squared": 0.24371,
+   "team": "Serbia",
+   "team_code": "SRB",
+   "iso3": "SRB",
+   "country_name": "Serbia",
+   "population": 6689039.0,
+   "gdp_pcap": 28758.37917,
+   "rating": 1714.56726,
+   "world_rank": 57,
+   "rated_at": "2026-11-16",
+   "matches_rated": 351,
+   "change_since_2000": -129.89758,
+   "expected_rating": 1582.35231,
+   "rating_above_expected": 132.21495,
+   "residual_z": 0.52334,
+   "r_squared": 0.24119,
    "n_countries": 174
-  },
-  {
-   "team": "Wales",
-   "team_code": "GB-WLS",
-   "iso3": null,
-   "country_name": null,
-   "population": null,
-   "gdp_pcap": null,
-   "rating": 1716.71382,
-   "world_rank": 56,
-   "rated_at": "2026-11-17",
-   "matches_rated": 708,
-   "change_since_2000": 184.26204,
-   "expected_rating": null,
-   "rating_above_expected": null,
-   "residual_z": null,
-   "r_squared": null,
-   "n_countries": null
   },
   {
    "team": "South Africa",
@@ -6639,33 +6657,15 @@
    "country_name": "South Africa",
    "population": 64747319.0,
    "gdp_pcap": 13889.23888,
-   "rating": 1716.03461,
-   "world_rank": 57,
+   "rating": 1710.00522,
+   "world_rank": 58,
    "rated_at": "2026-11-17",
    "matches_rated": 490,
-   "change_since_2000": -12.78978,
-   "expected_rating": 1668.95407,
-   "rating_above_expected": 47.08055,
-   "residual_z": 0.18697,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Serbia",
-   "team_code": "SRB",
-   "iso3": "SRB",
-   "country_name": "Serbia",
-   "population": 6689039.0,
-   "gdp_pcap": 28758.37917,
-   "rating": 1714.6707,
-   "world_rank": 58,
-   "rated_at": "2026-11-16",
-   "matches_rated": 351,
-   "change_since_2000": -129.7502,
-   "expected_rating": 1582.6498,
-   "rating_above_expected": 132.0209,
-   "residual_z": 0.5243,
-   "r_squared": 0.24371,
+   "change_since_2000": -18.98341,
+   "expected_rating": 1669.0754,
+   "rating_above_expected": 40.92983,
+   "residual_z": 0.16201,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6675,15 +6675,15 @@
    "country_name": "Czech Republic",
    "population": 10609239.0,
    "gdp_pcap": 50179.53386,
-   "rating": 1710.30236,
+   "rating": 1708.00975,
    "world_rank": 59,
    "rated_at": "2026-11-15",
    "matches_rated": 369,
-   "change_since_2000": -172.96248,
-   "expected_rating": 1663.10132,
-   "rating_above_expected": 47.20104,
-   "residual_z": 0.18745,
-   "r_squared": 0.24371,
+   "change_since_2000": -175.28586,
+   "expected_rating": 1662.45472,
+   "rating_above_expected": 45.55504,
+   "residual_z": 0.18032,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6693,15 +6693,15 @@
    "country_name": "Slovak Republic",
    "population": 5474881.0,
    "gdp_pcap": 41977.51553,
-   "rating": 1702.97251,
+   "rating": 1703.09187,
    "world_rank": 60,
    "rated_at": "2026-11-16",
    "matches_rated": 376,
-   "change_since_2000": 18.07854,
-   "expected_rating": 1603.07222,
-   "rating_above_expected": 99.90029,
-   "residual_z": 0.39674,
-   "r_squared": 0.24371,
+   "change_since_2000": 18.19565,
+   "expected_rating": 1602.54427,
+   "rating_above_expected": 100.5476,
+   "residual_z": 0.39799,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6711,15 +6711,15 @@
    "country_name": "Albania",
    "population": 2771508.0,
    "gdp_pcap": 20361.79277,
-   "rating": 1701.06451,
+   "rating": 1700.64535,
    "world_rank": 61,
    "rated_at": "2026-11-15",
    "matches_rated": 393,
-   "change_since_2000": 220.6746,
-   "expected_rating": 1493.09536,
-   "rating_above_expected": 207.96915,
-   "residual_z": 0.82592,
-   "r_squared": 0.24371,
+   "change_since_2000": 220.25301,
+   "expected_rating": 1493.0222,
+   "rating_above_expected": 207.62315,
+   "residual_z": 0.82182,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6729,15 +6729,15 @@
    "country_name": "Costa Rica",
    "population": 5152950.0,
    "gdp_pcap": 28390.39988,
-   "rating": 1688.54954,
+   "rating": 1688.68601,
    "world_rank": 62,
    "rated_at": "2026-11-17",
    "matches_rated": 716,
-   "change_since_2000": 46.25687,
-   "expected_rating": 1564.11098,
-   "rating_above_expected": 124.43855,
-   "residual_z": 0.49419,
-   "r_squared": 0.24371,
+   "change_since_2000": 46.3312,
+   "expected_rating": 1563.82485,
+   "rating_above_expected": 124.86117,
+   "residual_z": 0.49423,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6747,15 +6747,15 @@
    "country_name": "Iceland",
    "population": 398266.0,
    "gdp_pcap": 67443.7438,
-   "rating": 1688.25418,
+   "rating": 1687.06083,
    "world_rank": 63,
    "rated_at": "2026-11-16",
    "matches_rated": 510,
-   "change_since_2000": 91.37104,
-   "expected_rating": 1470.73805,
-   "rating_above_expected": 217.51612,
-   "residual_z": 0.86384,
-   "r_squared": 0.24371,
+   "change_since_2000": 90.17378,
+   "expected_rating": 1469.95221,
+   "rating_above_expected": 217.10862,
+   "residual_z": 0.85937,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6765,15 +6765,15 @@
    "country_name": "Israel",
    "population": 9517181.0,
    "gdp_pcap": 49539.47269,
-   "rating": 1687.76391,
+   "rating": 1686.67459,
    "world_rank": 64,
    "rated_at": "2026-11-17",
    "matches_rated": 495,
-   "change_since_2000": 45.80515,
-   "expected_rating": 1654.71511,
-   "rating_above_expected": 33.04881,
-   "residual_z": 0.13125,
-   "r_squared": 0.24371,
+   "change_since_2000": 44.74469,
+   "expected_rating": 1654.07783,
+   "rating_above_expected": 32.59676,
+   "residual_z": 0.12903,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6783,15 +6783,15 @@
    "country_name": "UAE",
    "population": 11346000.0,
    "gdp_pcap": 72660.14487,
-   "rating": 1686.0084,
+   "rating": 1686.30631,
    "world_rank": 65,
    "rated_at": "2026-11-17",
    "matches_rated": 618,
-   "change_since_2000": 64.60813,
-   "expected_rating": 1700.63232,
-   "rating_above_expected": -14.62392,
-   "residual_z": -0.05808,
-   "r_squared": 0.24371,
+   "change_since_2000": 64.81641,
+   "expected_rating": 1699.75669,
+   "rating_above_expected": -13.45039,
+   "residual_z": -0.05324,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6801,33 +6801,15 @@
    "country_name": "Bolivia",
    "population": 12581843.0,
    "gdp_pcap": 10089.6259,
-   "rating": 1683.75254,
+   "rating": 1683.51576,
    "world_rank": 66,
    "rated_at": "2026-11-17",
    "matches_rated": 534,
-   "change_since_2000": 103.52542,
-   "expected_rating": 1531.22708,
-   "rating_above_expected": 152.52546,
-   "residual_z": 0.60573,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "New Zealand",
-   "team_code": "NZL",
-   "iso3": "NZL",
-   "country_name": "New Zealand",
-   "population": 5251899.0,
-   "gdp_pcap": 49598.26506,
-   "rating": 1676.28926,
-   "world_rank": 67,
-   "rated_at": "2026-11-15",
-   "matches_rated": 424,
-   "change_since_2000": 33.26022,
-   "expected_rating": 1615.19743,
-   "rating_above_expected": 61.09183,
-   "residual_z": 0.24262,
-   "r_squared": 0.24371,
+   "change_since_2000": 103.24979,
+   "expected_rating": 1531.56684,
+   "rating_above_expected": 151.94892,
+   "residual_z": 0.60145,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6837,15 +6819,33 @@
    "country_name": "Jamaica",
    "population": 2837077.0,
    "gdp_pcap": 10741.48565,
-   "rating": 1673.22452,
-   "world_rank": 68,
+   "rating": 1680.75015,
+   "world_rank": 67,
    "rated_at": "2026-11-17",
    "matches_rated": 642,
-   "change_since_2000": 63.38878,
-   "expected_rating": 1437.54474,
-   "rating_above_expected": 235.67978,
-   "residual_z": 0.93597,
-   "r_squared": 0.24371,
+   "change_since_2000": 70.72669,
+   "expected_rating": 1437.86542,
+   "rating_above_expected": 242.88473,
+   "residual_z": 0.9614,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "New Zealand",
+   "team_code": "NZL",
+   "iso3": "NZL",
+   "country_name": "New Zealand",
+   "population": 5251899.0,
+   "gdp_pcap": 49598.26506,
+   "rating": 1676.98498,
+   "world_rank": 68,
+   "rated_at": "2026-11-15",
+   "matches_rated": 424,
+   "change_since_2000": 33.9032,
+   "expected_rating": 1614.56721,
+   "rating_above_expected": 62.41777,
+   "residual_z": 0.24707,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6855,15 +6855,15 @@
    "country_name": "Burkina Faso",
    "population": 24074580.0,
    "gdp_pcap": 2661.1876,
-   "rating": 1670.67105,
+   "rating": 1670.77801,
    "world_rank": 69,
    "rated_at": "2026-11-17",
    "matches_rated": 465,
-   "change_since_2000": 141.16786,
-   "expected_rating": 1455.46779,
-   "rating_above_expected": 215.20326,
-   "residual_z": 0.85465,
-   "r_squared": 0.24371,
+   "change_since_2000": 140.51604,
+   "expected_rating": 1456.6204,
+   "rating_above_expected": 214.1576,
+   "residual_z": 0.84769,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6873,15 +6873,15 @@
    "country_name": "Honduras",
    "population": 11005850.0,
    "gdp_pcap": 6863.33285,
-   "rating": 1668.2858,
+   "rating": 1669.06268,
    "world_rank": 70,
    "rated_at": "2026-11-17",
    "matches_rated": 614,
-   "change_since_2000": -103.99262,
-   "expected_rating": 1487.90045,
-   "rating_above_expected": 180.38535,
-   "residual_z": 0.71638,
-   "r_squared": 0.24371,
+   "change_since_2000": -103.67196,
+   "expected_rating": 1488.47943,
+   "rating_above_expected": 180.58326,
+   "residual_z": 0.71479,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6891,15 +6891,15 @@
    "country_name": "Haiti",
    "population": 11906095.0,
    "gdp_pcap": 2808.66975,
-   "rating": 1664.31258,
+   "rating": 1664.23419,
    "world_rank": 71,
    "rated_at": "2026-11-17",
    "matches_rated": 485,
-   "change_since_2000": 140.41632,
-   "expected_rating": 1413.35613,
-   "rating_above_expected": 250.95645,
-   "residual_z": 0.99664,
-   "r_squared": 0.24371,
+   "change_since_2000": 140.17669,
+   "expected_rating": 1414.48473,
+   "rating_above_expected": 249.74947,
+   "residual_z": 0.98857,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6909,15 +6909,15 @@
    "country_name": "Iraq",
    "population": 47020774.0,
    "gdp_pcap": 12554.13117,
-   "rating": 1647.84073,
+   "rating": 1648.57604,
    "world_rank": 72,
    "rated_at": "2026-11-17",
    "matches_rated": 656,
-   "change_since_2000": -25.91015,
-   "expected_rating": 1638.6081,
-   "rating_above_expected": 9.23263,
-   "residual_z": 0.03667,
-   "r_squared": 0.24371,
+   "change_since_2000": -25.2307,
+   "expected_rating": 1638.7959,
+   "rating_above_expected": 9.78013,
+   "residual_z": 0.03871,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6927,33 +6927,15 @@
    "country_name": "Georgia",
    "population": 3806671.0,
    "gdp_pcap": 27204.56113,
-   "rating": 1632.12119,
+   "rating": 1632.32287,
    "world_rank": 73,
    "rated_at": "2026-11-17",
    "matches_rated": 314,
-   "change_since_2000": 74.20333,
-   "expected_rating": 1540.11868,
-   "rating_above_expected": 92.00251,
-   "residual_z": 0.36538,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Angola",
-   "team_code": "AGO",
-   "iso3": "AGO",
-   "country_name": "Angola",
-   "population": 39040039.0,
-   "gdp_pcap": 7457.17479,
-   "rating": 1621.88551,
-   "world_rank": 74,
-   "rated_at": "2026-11-17",
-   "matches_rated": 418,
-   "change_since_2000": 42.83926,
-   "expected_rating": 1579.69925,
-   "rating_above_expected": 42.18626,
-   "residual_z": 0.16754,
-   "r_squared": 0.24371,
+   "change_since_2000": 74.43626,
+   "expected_rating": 1539.86281,
+   "rating_above_expected": 92.46006,
+   "residual_z": 0.36598,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6963,15 +6945,51 @@
    "country_name": "Romania",
    "population": 18908650.0,
    "gdp_pcap": 42605.11998,
-   "rating": 1619.64058,
-   "world_rank": 75,
+   "rating": 1630.36182,
+   "world_rank": 74,
    "rated_at": "2026-11-17",
    "matches_rated": 690,
-   "change_since_2000": -181.70996,
-   "expected_rating": 1687.00578,
-   "rating_above_expected": -67.3652,
-   "residual_z": -0.26753,
-   "r_squared": 0.24371,
+   "change_since_2000": -170.98225,
+   "expected_rating": 1686.45245,
+   "rating_above_expected": -56.09063,
+   "residual_z": -0.22202,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Cape Verde",
+   "team_code": "CPV",
+   "iso3": "CPV",
+   "country_name": "Cape Verde",
+   "population": 527326.0,
+   "gdp_pcap": 10625.35184,
+   "rating": 1624.71693,
+   "world_rank": 75,
+   "rated_at": "2026-11-17",
+   "matches_rated": 240,
+   "change_since_2000": 177.83078,
+   "expected_rating": 1324.77201,
+   "rating_above_expected": 299.94492,
+   "residual_z": 1.18726,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Angola",
+   "team_code": "AGO",
+   "iso3": "AGO",
+   "country_name": "Angola",
+   "population": 39040039.0,
+   "gdp_pcap": 7457.17479,
+   "rating": 1621.50458,
+   "world_rank": 76,
+   "rated_at": "2026-11-17",
+   "matches_rated": 418,
+   "change_since_2000": 41.517,
+   "expected_rating": 1580.2105,
+   "rating_above_expected": 41.29407,
+   "residual_z": 0.16345,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6981,15 +6999,15 @@
    "country_name": "Ghana",
    "population": 35064272.0,
    "gdp_pcap": 7404.44027,
-   "rating": 1618.41411,
-   "world_rank": 76,
+   "rating": 1618.64812,
+   "world_rank": 77,
    "rated_at": "2026-11-16",
    "matches_rated": 677,
-   "change_since_2000": 14.3006,
-   "expected_rating": 1571.90707,
-   "rating_above_expected": 46.50704,
-   "residual_z": 0.1847,
-   "r_squared": 0.24371,
+   "change_since_2000": 14.15206,
+   "expected_rating": 1572.4241,
+   "rating_above_expected": 46.22402,
+   "residual_z": 0.18297,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -6999,11 +7017,11 @@
    "country_name": "Cura\u00e7ao",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1612.66901,
-   "world_rank": 77,
+   "rating": 1612.72771,
+   "world_rank": 78,
    "rated_at": "2026-11-15",
    "matches_rated": 373,
-   "change_since_2000": 299.38348,
+   "change_since_2000": 299.47646,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -7011,21 +7029,21 @@
    "n_countries": null
   },
   {
-   "team": "Cape Verde",
-   "team_code": "CPV",
-   "iso3": "CPV",
-   "country_name": "Cape Verde",
-   "population": 527326.0,
-   "gdp_pcap": 10625.35184,
-   "rating": 1602.96642,
-   "world_rank": 78,
+   "team": "Palestine",
+   "team_code": "PSE",
+   "iso3": "PSE",
+   "country_name": "Palestine",
+   "population": 5589623.0,
+   "gdp_pcap": 3909.19827,
+   "rating": 1611.59502,
+   "world_rank": 79,
    "rated_at": "2026-11-17",
-   "matches_rated": 241,
-   "change_since_2000": 156.0487,
-   "expected_rating": 1324.42259,
-   "rating_above_expected": 278.54382,
-   "residual_z": 1.1062,
-   "r_squared": 0.24371,
+   "matches_rated": 256,
+   "change_since_2000": 243.16112,
+   "expected_rating": 1393.41799,
+   "rating_above_expected": 218.17703,
+   "residual_z": 0.8636,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7035,33 +7053,15 @@
    "country_name": "Guatemala",
    "population": 18687881.0,
    "gdp_pcap": 13328.77649,
-   "rating": 1602.06168,
-   "world_rank": 79,
+   "rating": 1603.72006,
+   "world_rank": 80,
    "rated_at": "2026-11-16",
    "matches_rated": 554,
-   "change_since_2000": -28.49025,
-   "expected_rating": 1582.45652,
-   "rating_above_expected": 19.60516,
-   "residual_z": 0.07786,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Palestine",
-   "team_code": "PSE",
-   "iso3": "PSE",
-   "country_name": "Palestine",
-   "population": 5589623.0,
-   "gdp_pcap": 3909.19827,
-   "rating": 1599.12781,
-   "world_rank": 80,
-   "rated_at": "2026-11-17",
-   "matches_rated": 256,
-   "change_since_2000": 230.79183,
-   "expected_rating": 1392.48325,
-   "rating_above_expected": 206.64456,
-   "residual_z": 0.82066,
-   "r_squared": 0.24371,
+   "change_since_2000": -26.88655,
+   "expected_rating": 1582.61951,
+   "rating_above_expected": 21.10055,
+   "residual_z": 0.08352,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7071,15 +7071,15 @@
    "country_name": "Gambia",
    "population": 2822093.0,
    "gdp_pcap": 3199.30847,
-   "rating": 1588.65076,
+   "rating": 1589.15854,
    "world_rank": 81,
    "rated_at": "2026-11-17",
    "matches_rated": 270,
-   "change_since_2000": 215.86883,
-   "expected_rating": 1329.0382,
-   "rating_above_expected": 259.61256,
-   "residual_z": 1.03102,
-   "r_squared": 0.24371,
+   "change_since_2000": 216.95312,
+   "expected_rating": 1330.10539,
+   "rating_above_expected": 259.05314,
+   "residual_z": 1.0254,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7089,15 +7089,15 @@
    "country_name": "Guinea",
    "population": 15099727.0,
    "gdp_pcap": 4320.52378,
-   "rating": 1585.91028,
+   "rating": 1587.26041,
    "world_rank": 82,
    "rated_at": "2026-11-16",
    "matches_rated": 540,
-   "change_since_2000": 6.12731,
-   "expected_rating": 1467.65053,
-   "rating_above_expected": 118.25975,
-   "residual_z": 0.46965,
-   "r_squared": 0.24371,
+   "change_since_2000": 7.57923,
+   "expected_rating": 1468.5106,
+   "rating_above_expected": 118.74981,
+   "residual_z": 0.47004,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7107,15 +7107,15 @@
    "country_name": "Tunisia",
    "population": 12348573.0,
    "gdp_pcap": 13135.58265,
-   "rating": 1583.73072,
+   "rating": 1583.64501,
    "world_rank": 83,
    "rated_at": "2026-11-17",
    "matches_rated": 670,
-   "change_since_2000": -126.55158,
-   "expected_rating": 1553.53764,
-   "rating_above_expected": 30.19308,
-   "residual_z": 0.11991,
-   "r_squared": 0.24371,
+   "change_since_2000": -126.34482,
+   "expected_rating": 1553.71505,
+   "rating_above_expected": 29.92996,
+   "residual_z": 0.11847,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7125,15 +7125,15 @@
    "country_name": "Benin",
    "population": 14814460.0,
    "gdp_pcap": 4143.14163,
-   "rating": 1578.87913,
+   "rating": 1583.16517,
    "world_rank": 84,
    "rated_at": "2026-11-16",
    "matches_rated": 330,
-   "change_since_2000": 248.54105,
-   "expected_rating": 1462.63583,
-   "rating_above_expected": 116.2433,
-   "residual_z": 0.46164,
-   "r_squared": 0.24371,
+   "change_since_2000": 252.80548,
+   "expected_rating": 1463.52199,
+   "rating_above_expected": 119.64319,
+   "residual_z": 0.47358,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7143,15 +7143,15 @@
    "country_name": "Montenegro",
    "population": 632729.0,
    "gdp_pcap": 29492.07923,
-   "rating": 1573.07478,
+   "rating": 1573.21338,
    "world_rank": 85,
    "rated_at": "2026-11-15",
    "matches_rated": 176,
-   "change_since_2000": 77.62969,
-   "expected_rating": 1427.72819,
-   "rating_above_expected": 145.34659,
-   "residual_z": 0.57722,
-   "r_squared": 0.24371,
+   "change_since_2000": 77.76885,
+   "expected_rating": 1427.44607,
+   "rating_above_expected": 145.76732,
+   "residual_z": 0.57698,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7161,15 +7161,15 @@
    "country_name": "Belarus",
    "population": 8997603.0,
    "gdp_pcap": 28456.77856,
-   "rating": 1571.14443,
+   "rating": 1571.34866,
    "world_rank": 86,
    "rated_at": "2026-11-15",
    "matches_rated": 322,
-   "change_since_2000": 150.21659,
-   "expected_rating": 1601.46908,
-   "rating_above_expected": -30.32465,
-   "residual_z": -0.12043,
-   "r_squared": 0.24371,
+   "change_since_2000": 150.43617,
+   "expected_rating": 1601.17421,
+   "rating_above_expected": -29.82555,
+   "residual_z": -0.11806,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7179,15 +7179,15 @@
    "country_name": "Finland",
    "population": 5623329.0,
    "gdp_pcap": 57574.23612,
-   "rating": 1568.96164,
+   "rating": 1568.79319,
    "world_rank": 87,
    "rated_at": "2026-11-15",
    "matches_rated": 807,
-   "change_since_2000": -15.10309,
-   "expected_rating": 1633.06763,
-   "rating_above_expected": -64.10599,
-   "residual_z": -0.25459,
-   "r_squared": 0.24371,
+   "change_since_2000": -15.27448,
+   "expected_rating": 1632.34461,
+   "rating_above_expected": -63.55142,
+   "residual_z": -0.25155,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7197,15 +7197,15 @@
    "country_name": "Syria",
    "population": 25620427.0,
    "gdp_pcap": 4085.72011,
-   "rating": 1561.07626,
+   "rating": 1561.94585,
    "world_rank": 88,
    "rated_at": "2026-11-17",
    "matches_rated": 488,
-   "change_since_2000": -30.3112,
-   "expected_rating": 1497.89914,
-   "rating_above_expected": 63.17712,
-   "residual_z": 0.2509,
-   "r_squared": 0.24371,
+   "change_since_2000": -29.55226,
+   "expected_rating": 1498.78672,
+   "rating_above_expected": 63.15913,
+   "residual_z": 0.25,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7215,15 +7215,15 @@
    "country_name": "Qatar",
    "population": 3115889.0,
    "gdp_pcap": 116057.3359,
-   "rating": 1559.76302,
+   "rating": 1556.34668,
    "world_rank": 89,
    "rated_at": "2026-11-17",
    "matches_rated": 644,
-   "change_since_2000": -44.92987,
-   "expected_rating": 1656.31469,
-   "rating_above_expected": -96.55168,
-   "residual_z": -0.38344,
-   "r_squared": 0.24371,
+   "change_since_2000": -48.4797,
+   "expected_rating": 1655.16738,
+   "rating_above_expected": -98.8207,
+   "residual_z": -0.39116,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7233,15 +7233,15 @@
    "country_name": "Suriname",
    "population": 639850.0,
    "gdp_pcap": 20256.66324,
-   "rating": 1555.17896,
+   "rating": 1555.12266,
    "world_rank": 90,
    "rated_at": "2026-11-15",
    "matches_rated": 321,
-   "change_since_2000": 122.43703,
-   "expected_rating": 1394.93108,
-   "rating_above_expected": 160.24788,
-   "residual_z": 0.6364,
-   "r_squared": 0.24371,
+   "change_since_2000": 122.39142,
+   "expected_rating": 1394.88031,
+   "rating_above_expected": 160.24235,
+   "residual_z": 0.63428,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7251,15 +7251,15 @@
    "country_name": "North Macedonia",
    "population": 1813791.0,
    "gdp_pcap": 26049.02092,
-   "rating": 1554.78518,
+   "rating": 1554.45234,
    "world_rank": 91,
    "rated_at": "2026-11-16",
    "matches_rated": 311,
-   "change_since_2000": 55.22873,
-   "expected_rating": 1486.83333,
-   "rating_above_expected": 67.95185,
-   "residual_z": 0.26986,
-   "r_squared": 0.24371,
+   "change_since_2000": 54.87996,
+   "expected_rating": 1486.61392,
+   "rating_above_expected": 67.83842,
+   "residual_z": 0.26852,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7269,15 +7269,15 @@
    "country_name": "Uganda",
    "population": 51384894.0,
    "gdp_pcap": 3047.99489,
-   "rating": 1553.5593,
+   "rating": 1554.31615,
    "world_rank": 92,
    "rated_at": "2026-11-17",
    "matches_rated": 658,
-   "change_since_2000": 22.20207,
-   "expected_rating": 1518.11896,
-   "rating_above_expected": 35.44033,
-   "residual_z": 0.14075,
-   "r_squared": 0.24371,
+   "change_since_2000": 22.7474,
+   "expected_rating": 1519.17801,
+   "rating_above_expected": 35.13814,
+   "residual_z": 0.13909,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7287,15 +7287,15 @@
    "country_name": "Zambia",
    "population": 21913874.0,
    "gdp_pcap": 3944.46383,
-   "rating": 1548.26146,
+   "rating": 1549.09377,
    "world_rank": 93,
    "rated_at": "2026-11-17",
    "matches_rated": 788,
-   "change_since_2000": -14.2879,
-   "expected_rating": 1484.34198,
-   "rating_above_expected": 63.91949,
-   "residual_z": 0.25385,
-   "r_squared": 0.24371,
+   "change_since_2000": -21.54706,
+   "expected_rating": 1485.25329,
+   "rating_above_expected": 63.84048,
+   "residual_z": 0.2527,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7305,15 +7305,15 @@
    "country_name": "Libya",
    "population": 7458555.0,
    "gdp_pcap": 14636.39331,
-   "rating": 1543.65864,
+   "rating": 1544.19493,
    "world_rank": 94,
    "rated_at": "2026-11-17",
    "matches_rated": 387,
-   "change_since_2000": 37.32357,
-   "expected_rating": 1529.59511,
-   "rating_above_expected": 14.06353,
-   "residual_z": 0.05585,
-   "r_squared": 0.24371,
+   "change_since_2000": 37.8751,
+   "expected_rating": 1529.71245,
+   "rating_above_expected": 14.48248,
+   "residual_z": 0.05733,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7323,15 +7323,15 @@
    "country_name": "Oman",
    "population": 5494691.0,
    "gdp_pcap": 37310.77532,
-   "rating": 1541.76688,
+   "rating": 1541.90834,
    "world_rank": 95,
    "rated_at": "2026-11-17",
    "matches_rated": 551,
-   "change_since_2000": 102.79572,
-   "expected_rating": 1592.78922,
-   "rating_above_expected": -51.02234,
-   "residual_z": -0.20263,
-   "r_squared": 0.24371,
+   "change_since_2000": 102.91589,
+   "expected_rating": 1592.33385,
+   "rating_above_expected": -50.42552,
+   "residual_z": -0.1996,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7341,15 +7341,15 @@
    "country_name": "Togo",
    "population": 9721608.0,
    "gdp_pcap": 3007.55596,
-   "rating": 1539.74366,
+   "rating": 1540.00622,
    "world_rank": 96,
    "rated_at": "2026-11-17",
    "matches_rated": 448,
-   "change_since_2000": 0.6211,
-   "expected_rating": 1405.95572,
-   "rating_above_expected": 133.78794,
-   "residual_z": 0.53132,
-   "r_squared": 0.24371,
+   "change_since_2000": 0.25322,
+   "expected_rating": 1407.0448,
+   "rating_above_expected": 132.96142,
+   "residual_z": 0.52629,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7359,15 +7359,15 @@
    "country_name": "Thailand",
    "population": 71619863.0,
    "gdp_pcap": 22695.94668,
-   "rating": 1532.14192,
+   "rating": 1533.41677,
    "world_rank": 97,
    "rated_at": "2026-11-17",
    "matches_rated": 853,
-   "change_since_2000": -86.23135,
-   "expected_rating": 1719.52849,
-   "rating_above_expected": -187.38657,
-   "residual_z": -0.74418,
-   "r_squared": 0.24371,
+   "change_since_2000": -85.00065,
+   "expected_rating": 1719.34586,
+   "rating_above_expected": -185.92908,
+   "residual_z": -0.73595,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7377,87 +7377,15 @@
    "country_name": "Gabon",
    "population": 2593130.0,
    "gdp_pcap": 19542.93836,
-   "rating": 1519.74904,
+   "rating": 1520.29958,
    "world_rank": 98,
    "rated_at": "2026-11-17",
    "matches_rated": 406,
-   "change_since_2000": -29.66916,
-   "expected_rating": 1484.99619,
-   "rating_above_expected": 34.75285,
-   "residual_z": 0.13802,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Mozambique",
-   "team_code": "MOZ",
-   "iso3": "MOZ",
-   "country_name": "Mozambique",
-   "population": 35631653.0,
-   "gdp_pcap": 1530.91465,
-   "rating": 1517.79118,
-   "world_rank": 99,
-   "rated_at": "2026-11-17",
-   "matches_rated": 379,
-   "change_since_2000": 157.03537,
-   "expected_rating": 1432.22702,
-   "rating_above_expected": 85.56416,
-   "residual_z": 0.33981,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Guyana",
-   "team_code": "GUY",
-   "iso3": "GUY",
-   "country_name": "Guyana",
-   "population": 835986.0,
-   "gdp_pcap": 79370.52198,
-   "rating": 1510.79141,
-   "world_rank": 100,
-   "rated_at": "2026-11-16",
-   "matches_rated": 297,
-   "change_since_2000": 274.18907,
-   "expected_rating": 1534.69832,
-   "rating_above_expected": -23.90691,
-   "residual_z": -0.09494,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Zimbabwe",
-   "team_code": "ZWE",
-   "iso3": "ZWE",
-   "country_name": "Zimbabwe",
-   "population": 16950795.0,
-   "gdp_pcap": 3675.57058,
-   "rating": 1505.2363,
-   "world_rank": 101,
-   "rated_at": "2026-11-16",
-   "matches_rated": 494,
-   "change_since_2000": -81.34402,
-   "expected_rating": 1460.92137,
-   "rating_above_expected": 44.31493,
-   "residual_z": 0.17599,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Estonia",
-   "team_code": "EST",
-   "iso3": "EST",
-   "country_name": "Estonia",
-   "population": 1344232.0,
-   "gdp_pcap": 42892.09544,
-   "rating": 1496.05101,
-   "world_rank": 102,
-   "rated_at": "2026-11-16",
-   "matches_rated": 553,
-   "change_since_2000": 94.56486,
-   "expected_rating": 1511.3981,
-   "rating_above_expected": -15.34709,
-   "residual_z": -0.06095,
-   "r_squared": 0.24371,
+   "change_since_2000": -26.99912,
+   "expected_rating": 1484.9492,
+   "rating_above_expected": 35.35039,
+   "residual_z": 0.13993,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7467,15 +7395,87 @@
    "country_name": "Vietnam",
    "population": 101598527.0,
    "gdp_pcap": 15429.33526,
-   "rating": 1495.95014,
-   "world_rank": 103,
+   "rating": 1519.2829,
+   "world_rank": 99,
    "rated_at": "2026-11-17",
    "matches_rated": 313,
-   "change_since_2000": 107.55172,
-   "expected_rating": 1708.37206,
-   "rating_above_expected": -212.42192,
-   "residual_z": -0.84361,
-   "r_squared": 0.24371,
+   "change_since_2000": 130.85429,
+   "expected_rating": 1708.42268,
+   "rating_above_expected": -189.13978,
+   "residual_z": -0.74866,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Mozambique",
+   "team_code": "MOZ",
+   "iso3": "MOZ",
+   "country_name": "Mozambique",
+   "population": 35631653.0,
+   "gdp_pcap": 1530.91465,
+   "rating": 1518.3062,
+   "world_rank": 100,
+   "rated_at": "2026-11-17",
+   "matches_rated": 379,
+   "change_since_2000": 157.19384,
+   "expected_rating": 1433.71525,
+   "rating_above_expected": 84.59095,
+   "residual_z": 0.33483,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Guyana",
+   "team_code": "GUY",
+   "iso3": "GUY",
+   "country_name": "Guyana",
+   "population": 835986.0,
+   "gdp_pcap": 79370.52198,
+   "rating": 1510.08842,
+   "world_rank": 101,
+   "rated_at": "2026-11-16",
+   "matches_rated": 297,
+   "change_since_2000": 274.15294,
+   "expected_rating": 1533.80241,
+   "rating_above_expected": -23.714,
+   "residual_z": -0.09387,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Zimbabwe",
+   "team_code": "ZWE",
+   "iso3": "ZWE",
+   "country_name": "Zimbabwe",
+   "population": 16950795.0,
+   "gdp_pcap": 3675.57058,
+   "rating": 1505.65728,
+   "world_rank": 102,
+   "rated_at": "2026-11-16",
+   "matches_rated": 492,
+   "change_since_2000": -81.02314,
+   "expected_rating": 1461.87956,
+   "rating_above_expected": 43.77772,
+   "residual_z": 0.17328,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Estonia",
+   "team_code": "EST",
+   "iso3": "EST",
+   "country_name": "Estonia",
+   "population": 1344232.0,
+   "gdp_pcap": 42892.09544,
+   "rating": 1495.78728,
+   "world_rank": 103,
+   "rated_at": "2026-11-16",
+   "matches_rated": 553,
+   "change_since_2000": 94.29984,
+   "expected_rating": 1510.87526,
+   "rating_above_expected": -15.08798,
+   "residual_z": -0.05972,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7485,15 +7485,15 @@
    "country_name": "Guinea-Bissau",
    "population": 2249515.0,
    "gdp_pcap": 2838.37582,
-   "rating": 1491.15148,
+   "rating": 1492.34185,
    "world_rank": 104,
    "rated_at": "2026-11-17",
    "matches_rated": 194,
-   "change_since_2000": 158.94305,
-   "expected_rating": 1303.23554,
-   "rating_above_expected": 187.91594,
-   "residual_z": 0.74628,
-   "r_squared": 0.24371,
+   "change_since_2000": 160.20581,
+   "expected_rating": 1304.37948,
+   "rating_above_expected": 187.96237,
+   "residual_z": 0.744,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7503,15 +7503,15 @@
    "country_name": "Dominican Republic",
    "population": 11520487.0,
    "gdp_pcap": 25662.87388,
-   "rating": 1490.59707,
+   "rating": 1490.55444,
    "world_rank": 105,
    "rated_at": "2026-11-17",
    "matches_rated": 153,
-   "change_since_2000": 117.07938,
-   "expected_rating": 1608.71474,
-   "rating_above_expected": -118.11767,
-   "residual_z": -0.46909,
-   "r_squared": 0.24371,
+   "change_since_2000": 116.76463,
+   "expected_rating": 1608.48032,
+   "rating_above_expected": -117.92588,
+   "residual_z": -0.46678,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7521,15 +7521,15 @@
    "country_name": "China",
    "population": 1416096094.0,
    "gdp_pcap": 25504.91715,
-   "rating": 1490.44018,
+   "rating": 1488.56405,
    "world_rank": 106,
    "rated_at": "2026-11-17",
    "matches_rated": 691,
-   "change_since_2000": -269.1022,
-   "expected_rating": 1928.84855,
-   "rating_above_expected": -438.40837,
-   "residual_z": -1.74108,
-   "r_squared": 0.24371,
+   "change_since_2000": -271.08355,
+   "expected_rating": 1928.55491,
+   "rating_above_expected": -439.99086,
+   "residual_z": -1.74159,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7539,11 +7539,11 @@
    "country_name": "New Caledonia",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1487.96647,
+   "rating": 1486.04913,
    "world_rank": 107,
    "rated_at": "2026-09-30",
    "matches_rated": 250,
-   "change_since_2000": 18.71227,
+   "change_since_2000": 16.78713,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -7557,15 +7557,15 @@
    "country_name": "Comoros",
    "population": 882847.0,
    "gdp_pcap": 3717.61456,
-   "rating": 1486.06914,
+   "rating": 1485.95682,
    "world_rank": 108,
    "rated_at": "2026-11-17",
    "matches_rated": 145,
-   "change_since_2000": 172.53264,
-   "expected_rating": 1264.99386,
-   "rating_above_expected": 221.07527,
-   "residual_z": 0.87797,
-   "r_squared": 0.24371,
+   "change_since_2000": 172.28573,
+   "expected_rating": 1265.98374,
+   "rating_above_expected": 219.97308,
+   "residual_z": 0.87071,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7575,15 +7575,15 @@
    "country_name": "North Korea",
    "population": 26571036.0,
    "gdp_pcap": 1542.77448,
-   "rating": 1482.65999,
+   "rating": 1483.07556,
    "world_rank": 109,
    "rated_at": "2025-06-10",
    "matches_rated": 379,
-   "change_since_2000": -63.95249,
-   "expected_rating": 1413.36038,
-   "rating_above_expected": 69.29961,
-   "residual_z": 0.27521,
-   "r_squared": 0.24371,
+   "change_since_2000": -63.56594,
+   "expected_rating": 1414.8477,
+   "rating_above_expected": 68.22786,
+   "residual_z": 0.27006,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7593,15 +7593,15 @@
    "country_name": "Niger",
    "population": 27917831.0,
    "gdp_pcap": 1870.05045,
-   "rating": 1482.09483,
+   "rating": 1482.47048,
    "world_rank": 110,
    "rated_at": "2026-11-17",
    "matches_rated": 264,
-   "change_since_2000": 56.76844,
-   "expected_rating": 1433.83484,
-   "rating_above_expected": 48.25999,
-   "residual_z": 0.19166,
-   "r_squared": 0.24371,
+   "change_since_2000": 57.47411,
+   "expected_rating": 1435.20295,
+   "rating_above_expected": 47.26754,
+   "residual_z": 0.1871,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7611,15 +7611,15 @@
    "country_name": "Kyrgyz Republic",
    "population": 7295034.0,
    "gdp_pcap": 7567.34334,
-   "rating": 1478.42179,
+   "rating": 1480.60096,
    "world_rank": 111,
    "rated_at": "2026-11-17",
    "matches_rated": 189,
-   "change_since_2000": 136.12052,
-   "expected_rating": 1469.21173,
-   "rating_above_expected": 9.21006,
-   "residual_z": 0.03658,
-   "r_squared": 0.24371,
+   "change_since_2000": 138.27125,
+   "expected_rating": 1469.73591,
+   "rating_above_expected": 10.86504,
+   "residual_z": 0.04301,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7629,51 +7629,15 @@
    "country_name": "Trinidad and Tobago",
    "population": 1511155.0,
    "gdp_pcap": 33144.88032,
-   "rating": 1475.83955,
+   "rating": 1475.73349,
    "world_rank": 112,
    "rated_at": "2026-10-04",
    "matches_rated": 702,
-   "change_since_2000": -248.38799,
-   "expected_rating": 1496.17901,
-   "rating_above_expected": -20.33946,
-   "residual_z": -0.08078,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Rwanda",
-   "team_code": "RWA",
-   "iso3": "RWA",
-   "country_name": "Rwanda",
-   "population": 14569341.0,
-   "gdp_pcap": 3512.30613,
-   "rating": 1474.69743,
-   "world_rank": 113,
-   "rated_at": "2026-11-17",
-   "matches_rated": 273,
-   "change_since_2000": -12.65745,
-   "expected_rating": 1446.77376,
-   "rating_above_expected": 27.92366,
-   "residual_z": 0.1109,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Malaysia",
-   "team_code": "MYS",
-   "iso3": "MYS",
-   "country_name": "Malaysia",
-   "population": 35977838.0,
-   "gdp_pcap": 35989.79488,
-   "rating": 1472.41688,
-   "world_rank": 114,
-   "rated_at": "2026-11-17",
-   "matches_rated": 806,
-   "change_since_2000": 46.87325,
-   "expected_rating": 1714.81242,
-   "rating_above_expected": -242.39554,
-   "residual_z": -0.96264,
-   "r_squared": 0.24371,
+   "change_since_2000": -248.55558,
+   "expected_rating": 1495.81352,
+   "rating_above_expected": -20.08003,
+   "residual_z": -0.07948,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7683,16 +7647,34 @@
    "country_name": "Faeroe Islands",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1472.10407,
-   "world_rank": 115,
+   "rating": 1472.16096,
+   "world_rank": 113,
    "rated_at": "2026-11-16",
    "matches_rated": 276,
-   "change_since_2000": 259.45756,
+   "change_since_2000": 259.51589,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
    "r_squared": null,
    "n_countries": null
+  },
+  {
+   "team": "Rwanda",
+   "team_code": "RWA",
+   "iso3": "RWA",
+   "country_name": "Rwanda",
+   "population": 14569341.0,
+   "gdp_pcap": 3512.30613,
+   "rating": 1468.46532,
+   "world_rank": 114,
+   "rated_at": "2026-11-17",
+   "matches_rated": 273,
+   "change_since_2000": -19.11317,
+   "expected_rating": 1447.76193,
+   "rating_above_expected": 20.70339,
+   "residual_z": 0.08195,
+   "r_squared": 0.24119,
+   "n_countries": 174
   },
   {
    "team": "Bahrain",
@@ -7701,15 +7683,15 @@
    "country_name": "Bahrain",
    "population": 1643332.0,
    "gdp_pcap": 60839.23381,
-   "rating": 1464.71679,
-   "world_rank": 116,
+   "rating": 1464.52311,
+   "world_rank": 115,
    "rated_at": "2026-11-17",
    "matches_rated": 586,
-   "change_since_2000": 30.97843,
-   "expected_rating": 1556.00137,
-   "rating_above_expected": -91.28458,
-   "residual_z": -0.36252,
-   "r_squared": 0.24371,
+   "change_since_2000": 30.74461,
+   "expected_rating": 1555.26048,
+   "rating_above_expected": -90.73737,
+   "residual_z": -0.35916,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7719,15 +7701,15 @@
    "country_name": "Indonesia",
    "population": 285721236.0,
    "gdp_pcap": 15391.06911,
-   "rating": 1461.64898,
-   "world_rank": 117,
+   "rating": 1463.28414,
+   "world_rank": 116,
    "rated_at": "2026-10-05",
    "matches_rated": 706,
-   "change_since_2000": -46.31425,
-   "expected_rating": 1777.06485,
-   "rating_above_expected": -315.41586,
-   "residual_z": -1.25263,
-   "r_squared": 0.24371,
+   "change_since_2000": -44.72035,
+   "expected_rating": 1777.10345,
+   "rating_above_expected": -313.81932,
+   "residual_z": -1.24218,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7737,15 +7719,15 @@
    "country_name": "Madagascar",
    "population": 32740678.0,
    "gdp_pcap": 1720.26523,
-   "rating": 1461.3109,
-   "world_rank": 118,
+   "rating": 1462.07787,
+   "world_rank": 117,
    "rated_at": "2026-11-17",
    "matches_rated": 292,
-   "change_since_2000": -146.45647,
-   "expected_rating": 1437.00052,
-   "rating_above_expected": 24.31038,
-   "residual_z": 0.09655,
-   "r_squared": 0.24371,
+   "change_since_2000": -130.23348,
+   "expected_rating": 1438.41799,
+   "rating_above_expected": 23.65987,
+   "residual_z": 0.09365,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7755,15 +7737,15 @@
    "country_name": "Bulgaria",
    "population": 6714560.0,
    "gdp_pcap": 36210.72816,
-   "rating": 1459.84948,
-   "world_rank": 119,
+   "rating": 1459.97691,
+   "world_rank": 118,
    "rated_at": "2026-11-16",
    "matches_rated": 680,
-   "change_since_2000": -188.23566,
-   "expected_rating": 1603.47979,
-   "rating_above_expected": -143.63031,
-   "residual_z": -0.57041,
-   "r_squared": 0.24371,
+   "change_since_2000": -188.11013,
+   "expected_rating": 1603.04024,
+   "rating_above_expected": -143.06333,
+   "residual_z": -0.56628,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7773,15 +7755,15 @@
    "country_name": "Kenya",
    "population": 57532493.0,
    "gdp_pcap": 6158.76678,
-   "rating": 1458.66266,
-   "world_rank": 120,
+   "rating": 1458.46417,
+   "world_rank": 119,
    "rated_at": "2026-11-17",
    "matches_rated": 668,
-   "change_since_2000": -8.61293,
-   "expected_rating": 1588.46096,
-   "rating_above_expected": -129.79829,
-   "residual_z": -0.51548,
-   "r_squared": 0.24371,
+   "change_since_2000": -8.55425,
+   "expected_rating": 1589.08503,
+   "rating_above_expected": -130.62085,
+   "residual_z": -0.51703,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7791,15 +7773,15 @@
    "country_name": "Sudan",
    "population": 51662147.0,
    "gdp_pcap": 1865.51403,
-   "rating": 1455.08327,
-   "world_rank": 121,
+   "rating": 1455.24565,
+   "world_rank": 120,
    "rated_at": "2026-11-16",
    "matches_rated": 465,
-   "change_since_2000": 14.25839,
-   "expected_rating": 1474.63791,
-   "rating_above_expected": -19.55463,
-   "residual_z": -0.07766,
-   "r_squared": 0.24371,
+   "change_since_2000": 14.48488,
+   "expected_rating": 1475.99945,
+   "rating_above_expected": -20.7538,
+   "residual_z": -0.08215,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7809,16 +7791,34 @@
    "country_name": "French Polynesia",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1453.96821,
-   "world_rank": 122,
+   "rating": 1453.69451,
+   "world_rank": 121,
    "rated_at": "2026-11-16",
    "matches_rated": 228,
-   "change_since_2000": -144.09982,
+   "change_since_2000": -144.45041,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
    "r_squared": null,
    "n_countries": null
+  },
+  {
+   "team": "Lebanon",
+   "team_code": "LBN",
+   "iso3": "LBN",
+   "country_name": "Lebanon",
+   "population": 5849421.0,
+   "gdp_pcap": 10819.79651,
+   "rating": 1448.27297,
+   "world_rank": 122,
+   "rated_at": "2026-11-17",
+   "matches_rated": 341,
+   "change_since_2000": -31.31925,
+   "expected_rating": 1486.72542,
+   "rating_above_expected": -38.45245,
+   "residual_z": -0.1522,
+   "r_squared": 0.24119,
+   "n_countries": 174
   },
   {
    "team": "Kuwait",
@@ -7827,15 +7827,15 @@
    "country_name": "Kuwait",
    "population": 5026078.0,
    "gdp_pcap": 46572.35764,
-   "rating": 1447.577,
+   "rating": 1447.99025,
    "world_rank": 123,
    "rated_at": "2026-11-17",
    "matches_rated": 686,
-   "change_since_2000": -258.68784,
-   "expected_rating": 1606.64713,
-   "rating_above_expected": -159.07013,
-   "residual_z": -0.63173,
-   "r_squared": 0.24371,
+   "change_since_2000": -258.38578,
+   "expected_rating": 1606.05629,
+   "rating_above_expected": -158.06603,
+   "residual_z": -0.62567,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7845,15 +7845,15 @@
    "country_name": "Burundi",
    "population": 14390003.0,
    "gdp_pcap": 848.37448,
-   "rating": 1445.48209,
+   "rating": 1445.96099,
    "world_rank": 124,
    "rated_at": "2026-11-17",
    "matches_rated": 221,
-   "change_since_2000": -68.4723,
-   "expected_rating": 1319.08469,
-   "rating_above_expected": 126.3974,
-   "residual_z": 0.50197,
-   "r_squared": 0.24371,
+   "change_since_2000": -68.0819,
+   "expected_rating": 1320.9486,
+   "rating_above_expected": 125.01239,
+   "residual_z": 0.49483,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7863,51 +7863,15 @@
    "country_name": "Kazakhstan",
    "population": 20843754.0,
    "gdp_pcap": 38237.52103,
-   "rating": 1442.55227,
+   "rating": 1442.64397,
    "world_rank": 125,
    "rated_at": "2026-11-16",
    "matches_rated": 271,
-   "change_since_2000": -83.93816,
-   "expected_rating": 1683.84172,
-   "rating_above_expected": -241.28945,
-   "residual_z": -0.95825,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Malawi",
-   "team_code": "MWI",
-   "iso3": "MWI",
-   "country_name": "Malawi",
-   "population": 22216120.0,
-   "gdp_pcap": 1689.43091,
-   "rating": 1440.71525,
-   "world_rank": 126,
-   "rated_at": "2026-11-17",
-   "matches_rated": 633,
-   "change_since_2000": 72.76615,
-   "expected_rating": 1409.53884,
-   "rating_above_expected": 31.17641,
-   "residual_z": 0.12381,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Lebanon",
-   "team_code": "LBN",
-   "iso3": "LBN",
-   "country_name": "Lebanon",
-   "population": 5849421.0,
-   "gdp_pcap": 10819.79651,
-   "rating": 1439.82621,
-   "world_rank": 127,
-   "rated_at": "2026-11-17",
-   "matches_rated": 341,
-   "change_since_2000": -39.69887,
-   "expected_rating": 1486.4187,
-   "rating_above_expected": -46.59249,
-   "residual_z": -0.18504,
-   "r_squared": 0.24371,
+   "change_since_2000": -83.91632,
+   "expected_rating": 1683.35377,
+   "rating_above_expected": -240.70979,
+   "residual_z": -0.95279,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7917,15 +7881,33 @@
    "country_name": "Liberia",
    "population": 5731206.0,
    "gdp_pcap": 1751.85031,
-   "rating": 1439.01398,
-   "world_rank": 128,
+   "rating": 1442.15052,
+   "world_rank": 126,
    "rated_at": "2026-11-17",
    "matches_rated": 306,
-   "change_since_2000": -86.38238,
-   "expected_rating": 1322.476,
-   "rating_above_expected": 116.53798,
-   "residual_z": 0.46282,
-   "r_squared": 0.24371,
+   "change_since_2000": -81.85966,
+   "expected_rating": 1323.90509,
+   "rating_above_expected": 118.24543,
+   "residual_z": 0.46805,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Malawi",
+   "team_code": "MWI",
+   "iso3": "MWI",
+   "country_name": "Malawi",
+   "population": 22216120.0,
+   "gdp_pcap": 1689.43091,
+   "rating": 1441.52809,
+   "world_rank": 127,
+   "rated_at": "2026-11-17",
+   "matches_rated": 633,
+   "change_since_2000": 73.31409,
+   "expected_rating": 1410.97254,
+   "rating_above_expected": 30.55555,
+   "residual_z": 0.12095,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7935,15 +7917,15 @@
    "country_name": "Sierra Leone",
    "population": 8819794.0,
    "gdp_pcap": 3255.82436,
-   "rating": 1438.73637,
-   "world_rank": 129,
+   "rating": 1440.86376,
+   "world_rank": 128,
    "rated_at": "2026-11-17",
    "matches_rated": 305,
-   "change_since_2000": -32.57916,
-   "expected_rating": 1406.55001,
-   "rating_above_expected": 32.18636,
-   "residual_z": 0.12782,
-   "r_squared": 0.24371,
+   "change_since_2000": -30.73528,
+   "expected_rating": 1407.59149,
+   "rating_above_expected": 33.27228,
+   "residual_z": 0.1317,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7953,15 +7935,15 @@
    "country_name": "Equatorial Guinea",
    "population": 1938431.0,
    "gdp_pcap": 14767.56593,
-   "rating": 1435.56825,
-   "world_rank": 130,
+   "rating": 1436.4821,
+   "world_rank": 129,
    "rated_at": "2026-11-16",
    "matches_rated": 182,
-   "change_since_2000": 148.50207,
-   "expected_rating": 1440.58307,
-   "rating_above_expected": -5.01482,
-   "residual_z": -0.01992,
-   "r_squared": 0.24371,
+   "change_since_2000": 149.28625,
+   "expected_rating": 1440.71256,
+   "rating_above_expected": -4.23046,
+   "residual_z": -0.01675,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7971,15 +7953,15 @@
    "country_name": "Tajikistan",
    "population": 10786734.0,
    "gdp_pcap": 5122.38472,
-   "rating": 1427.23939,
-   "world_rank": 131,
+   "rating": 1427.55313,
+   "world_rank": 130,
    "rated_at": "2026-11-17",
    "matches_rated": 206,
-   "change_since_2000": -105.97061,
-   "expected_rating": 1460.43449,
-   "rating_above_expected": -33.1951,
-   "residual_z": -0.13183,
-   "r_squared": 0.24371,
+   "change_since_2000": -105.6881,
+   "expected_rating": 1461.19404,
+   "rating_above_expected": -33.64091,
+   "residual_z": -0.13316,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -7989,33 +7971,15 @@
    "country_name": "Botswana",
    "population": 2562122.0,
    "gdp_pcap": 18189.03301,
-   "rating": 1426.16277,
-   "world_rank": 132,
+   "rating": 1426.37854,
+   "world_rank": 131,
    "rated_at": "2026-11-17",
    "matches_rated": 336,
-   "change_since_2000": 195.88402,
-   "expected_rating": 1477.78338,
-   "rating_above_expected": -51.6206,
-   "residual_z": -0.205,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Mauritania",
-   "team_code": "MRT",
-   "iso3": "MRT",
-   "country_name": "Mauritania",
-   "population": 5315065.0,
-   "gdp_pcap": 6709.96294,
-   "rating": 1421.29646,
-   "world_rank": 133,
-   "rated_at": "2026-11-17",
-   "matches_rated": 276,
-   "change_since_2000": 127.97181,
-   "expected_rating": 1437.36959,
-   "rating_above_expected": -16.07313,
-   "residual_z": -0.06383,
-   "r_squared": 0.24371,
+   "change_since_2000": 196.45257,
+   "expected_rating": 1477.78079,
+   "rating_above_expected": -51.40225,
+   "residual_z": -0.20346,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8025,15 +7989,33 @@
    "country_name": "El Salvador",
    "population": 6365503.0,
    "gdp_pcap": 12221.09674,
-   "rating": 1416.29127,
-   "world_rank": 134,
+   "rating": 1417.0346,
+   "world_rank": 132,
    "rated_at": "2026-10-02",
    "matches_rated": 608,
-   "change_since_2000": -125.77761,
-   "expected_rating": 1502.92897,
-   "rating_above_expected": -86.6377,
-   "residual_z": -0.34407,
-   "r_squared": 0.24371,
+   "change_since_2000": -125.19096,
+   "expected_rating": 1503.15954,
+   "rating_above_expected": -86.12494,
+   "residual_z": -0.3409,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Mauritania",
+   "team_code": "MRT",
+   "iso3": "MRT",
+   "country_name": "Mauritania",
+   "population": 5315065.0,
+   "gdp_pcap": 6709.96294,
+   "rating": 1416.63125,
+   "world_rank": 133,
+   "rated_at": "2026-11-17",
+   "matches_rated": 276,
+   "change_since_2000": 123.86019,
+   "expected_rating": 1437.97203,
+   "rating_above_expected": -21.34078,
+   "residual_z": -0.08447,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8043,15 +8025,15 @@
    "country_name": "Vanuatu",
    "population": 335169.0,
    "gdp_pcap": 3188.80002,
-   "rating": 1414.59958,
-   "world_rank": 135,
+   "rating": 1414.84374,
+   "world_rank": 134,
    "rated_at": "2026-10-03",
    "matches_rated": 214,
-   "change_since_2000": 14.2255,
-   "expected_rating": 1186.74152,
-   "rating_above_expected": 227.85806,
-   "residual_z": 0.90491,
-   "r_squared": 0.24371,
+   "change_since_2000": 14.45185,
+   "expected_rating": 1187.83865,
+   "rating_above_expected": 227.00509,
+   "residual_z": 0.89854,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8061,15 +8043,15 @@
    "country_name": "Cuba",
    "population": 10937203.0,
    "gdp_pcap": 15295.86616,
-   "rating": 1412.31074,
-   "world_rank": 136,
+   "rating": 1412.6981,
+   "world_rank": 135,
    "rated_at": "2026-11-16",
    "matches_rated": 369,
-   "change_since_2000": -154.91663,
-   "expected_rating": 1559.04443,
-   "rating_above_expected": -146.73369,
-   "residual_z": -0.58273,
-   "r_squared": 0.24371,
+   "change_since_2000": -154.56854,
+   "expected_rating": 1559.12959,
+   "rating_above_expected": -146.4315,
+   "residual_z": -0.57961,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8079,15 +8061,15 @@
    "country_name": "Namibia",
    "population": 3092816.0,
    "gdp_pcap": 10740.46072,
-   "rating": 1405.12001,
-   "world_rank": 137,
+   "rating": 1406.07623,
+   "world_rank": 136,
    "rated_at": "2026-11-16",
    "matches_rated": 284,
-   "change_since_2000": -19.0545,
-   "expected_rating": 1443.28856,
-   "rating_above_expected": -38.16856,
-   "residual_z": -0.15158,
-   "r_squared": 0.24371,
+   "change_since_2000": -18.67095,
+   "expected_rating": 1443.60817,
+   "rating_above_expected": -37.53194,
+   "residual_z": -0.14856,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8097,15 +8079,15 @@
    "country_name": "Lesotho",
    "population": 2363325.0,
    "gdp_pcap": 2716.15309,
-   "rating": 1404.57209,
-   "world_rank": 138,
+   "rating": 1404.56677,
+   "world_rank": 137,
    "rated_at": "2026-11-17",
    "matches_rated": 302,
-   "change_since_2000": 92.10243,
-   "expected_rating": 1302.5946,
-   "rating_above_expected": 101.97749,
-   "residual_z": 0.40499,
-   "r_squared": 0.24371,
+   "change_since_2000": 91.60719,
+   "expected_rating": 1303.76502,
+   "rating_above_expected": 100.80175,
+   "residual_z": 0.399,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8115,15 +8097,15 @@
    "country_name": "Fiji",
    "population": 933154.0,
    "gdp_pcap": 14765.58232,
-   "rating": 1403.1958,
-   "world_rank": 139,
+   "rating": 1403.44602,
+   "world_rank": 138,
    "rated_at": "2026-10-03",
    "matches_rated": 263,
-   "change_since_2000": -259.6115,
-   "expected_rating": 1391.8462,
-   "rating_above_expected": 11.34961,
-   "residual_z": 0.04507,
-   "r_squared": 0.24371,
+   "change_since_2000": -259.38438,
+   "expected_rating": 1391.98535,
+   "rating_above_expected": 11.46068,
+   "residual_z": 0.04536,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8133,33 +8115,15 @@
    "country_name": "Azerbaijan",
    "population": 10397713.0,
    "gdp_pcap": 23177.53343,
-   "rating": 1402.35499,
-   "world_rank": 140,
+   "rating": 1402.43768,
+   "world_rank": 139,
    "rated_at": "2026-11-16",
    "matches_rated": 316,
-   "change_since_2000": 138.10451,
-   "expected_rating": 1592.78458,
-   "rating_above_expected": -190.42959,
-   "residual_z": -0.75627,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Nicaragua",
-   "team_code": "NIC",
-   "iso3": "NIC",
-   "country_name": "Nicaragua",
-   "population": 7007502.0,
-   "gdp_pcap": 8023.40633,
-   "rating": 1401.76181,
-   "world_rank": 141,
-   "rated_at": "2026-10-04",
-   "matches_rated": 220,
-   "change_since_2000": 319.22347,
-   "expected_rating": 1471.75729,
-   "rating_above_expected": -69.99549,
-   "residual_z": -0.27798,
-   "r_squared": 0.24371,
+   "change_since_2000": 138.21472,
+   "expected_rating": 1592.61427,
+   "rating_above_expected": -190.17659,
+   "residual_z": -0.75277,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8169,15 +8133,33 @@
    "country_name": "Tanzania",
    "population": 70545865.0,
    "gdp_pcap": 3924.40183,
-   "rating": 1400.4635,
-   "world_rank": 142,
+   "rating": 1402.06349,
+   "world_rank": 140,
    "rated_at": "2026-11-17",
    "matches_rated": 558,
-   "change_since_2000": 79.84634,
-   "expected_rating": 1561.80919,
-   "rating_above_expected": -161.34569,
-   "residual_z": -0.64076,
-   "r_squared": 0.24371,
+   "change_since_2000": 81.58334,
+   "expected_rating": 1562.70833,
+   "rating_above_expected": -160.64483,
+   "residual_z": -0.63587,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Nicaragua",
+   "team_code": "NIC",
+   "iso3": "NIC",
+   "country_name": "Nicaragua",
+   "population": 7007502.0,
+   "gdp_pcap": 8023.40633,
+   "rating": 1401.67132,
+   "world_rank": 141,
+   "rated_at": "2026-10-04",
+   "matches_rated": 220,
+   "change_since_2000": 319.10818,
+   "expected_rating": 1472.24594,
+   "rating_above_expected": -70.57462,
+   "residual_z": -0.27935,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8187,15 +8169,15 @@
    "country_name": "Ethiopia",
    "population": 135472051.0,
    "gdp_pcap": 3106.93422,
-   "rating": 1399.03572,
-   "world_rank": 143,
+   "rating": 1401.38997,
+   "world_rank": 142,
    "rated_at": "2026-11-17",
    "matches_rated": 402,
-   "change_since_2000": -49.79432,
-   "expected_rating": 1584.44042,
-   "rating_above_expected": -185.4047,
-   "residual_z": -0.73631,
-   "r_squared": 0.24371,
+   "change_since_2000": -48.47196,
+   "expected_rating": 1585.47497,
+   "rating_above_expected": -184.085,
+   "residual_z": -0.72865,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8205,15 +8187,15 @@
    "country_name": "Armenia",
    "population": 2952365.0,
    "gdp_pcap": 21539.01147,
-   "rating": 1393.3123,
-   "world_rank": 144,
+   "rating": 1393.11825,
+   "world_rank": 143,
    "rated_at": "2026-11-15",
    "matches_rated": 278,
-   "change_since_2000": -29.6339,
-   "expected_rating": 1502.32753,
-   "rating_above_expected": -109.01523,
-   "residual_z": -0.43294,
-   "r_squared": 0.24371,
+   "change_since_2000": -29.82874,
+   "expected_rating": 1502.21891,
+   "rating_above_expected": -109.10065,
+   "residual_z": -0.43185,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8223,15 +8205,15 @@
    "country_name": "Papua New Guinea",
    "population": 10762817.0,
    "gdp_pcap": 4521.77359,
-   "rating": 1390.12069,
-   "world_rank": 145,
+   "rating": 1390.20638,
+   "world_rank": 144,
    "rated_at": "2026-09-30",
    "matches_rated": 151,
-   "change_since_2000": 56.37533,
-   "expected_rating": 1449.14991,
-   "rating_above_expected": -59.02922,
-   "residual_z": -0.23443,
-   "r_squared": 0.24371,
+   "change_since_2000": 56.44844,
+   "expected_rating": 1449.98635,
+   "rating_above_expected": -59.77997,
+   "residual_z": -0.23662,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8241,16 +8223,34 @@
    "country_name": "St. Vincent and the Grenadines",
    "population": 99924.0,
    "gdp_pcap": 20092.3654,
-   "rating": 1381.43889,
-   "world_rank": 146,
+   "rating": 1381.54376,
+   "world_rank": 145,
    "rated_at": "2026-11-14",
    "matches_rated": 214,
-   "change_since_2000": -10.2258,
+   "change_since_2000": -10.34943,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
    "r_squared": null,
    "n_countries": null
+  },
+  {
+   "team": "Malaysia",
+   "team_code": "MYS",
+   "iso3": "MYS",
+   "country_name": "Malaysia",
+   "population": 35977838.0,
+   "gdp_pcap": 35989.79488,
+   "rating": 1378.97309,
+   "world_rank": 146,
+   "rated_at": "2026-11-17",
+   "matches_rated": 805,
+   "change_since_2000": -46.59929,
+   "expected_rating": 1714.35466,
+   "rating_above_expected": -335.38156,
+   "residual_z": -1.32752,
+   "r_squared": 0.24119,
+   "n_countries": 174
   },
   {
    "team": "Solomon Islands",
@@ -8259,15 +8259,15 @@
    "country_name": "Solomon Islands",
    "population": 838645.0,
    "gdp_pcap": 2615.32949,
-   "rating": 1373.24613,
+   "rating": 1374.45071,
    "world_rank": 147,
    "rated_at": "2026-09-30",
    "matches_rated": 210,
-   "change_since_2000": -209.5497,
-   "expected_rating": 1230.16571,
-   "rating_above_expected": 143.08042,
-   "residual_z": 0.56823,
-   "r_squared": 0.24371,
+   "change_since_2000": -208.39136,
+   "expected_rating": 1231.37301,
+   "rating_above_expected": 143.07771,
+   "residual_z": 0.56634,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8277,15 +8277,15 @@
    "country_name": "Luxembourg",
    "population": 680453.0,
    "gdp_pcap": 131037.5237,
-   "rating": 1370.22985,
+   "rating": 1370.90656,
    "world_rank": 148,
    "rated_at": "2026-11-16",
    "matches_rated": 448,
-   "change_since_2000": 239.61985,
-   "expected_rating": 1565.74758,
-   "rating_above_expected": -195.51773,
-   "residual_z": -0.77647,
-   "r_squared": 0.24371,
+   "change_since_2000": 240.31129,
+   "expected_rating": 1564.54538,
+   "rating_above_expected": -193.63882,
+   "residual_z": -0.76647,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8295,15 +8295,15 @@
    "country_name": "Cyprus",
    "population": 1370754.0,
    "gdp_pcap": 55720.00354,
-   "rating": 1369.11644,
+   "rating": 1370.03434,
    "world_rank": 149,
    "rated_at": "2026-11-15",
    "matches_rated": 421,
-   "change_since_2000": -158.12741,
-   "expected_rating": 1536.06479,
-   "rating_above_expected": -166.94834,
-   "residual_z": -0.66301,
-   "r_squared": 0.24371,
+   "change_since_2000": -157.1898,
+   "expected_rating": 1535.38044,
+   "rating_above_expected": -165.3461,
+   "residual_z": -0.65448,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8313,11 +8313,11 @@
    "country_name": "Puerto Rico",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1356.73873,
+   "rating": 1356.75481,
    "world_rank": 150,
    "rated_at": "2026-11-16",
    "matches_rated": 140,
-   "change_since_2000": 215.10604,
+   "change_since_2000": 214.83701,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8331,15 +8331,15 @@
    "country_name": "Turkmenistan",
    "population": 7618847.0,
    "gdp_pcap": 18623.63459,
-   "rating": 1353.12041,
+   "rating": 1353.82012,
    "world_rank": 151,
    "rated_at": "2025-11-18",
    "matches_rated": 174,
-   "change_since_2000": -126.01446,
-   "expected_rating": 1552.52555,
-   "rating_above_expected": -199.40515,
-   "residual_z": -0.79191,
-   "r_squared": 0.24371,
+   "change_since_2000": -125.34431,
+   "expected_rating": 1552.49414,
+   "rating_above_expected": -198.67402,
+   "residual_z": -0.7864,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8349,15 +8349,15 @@
    "country_name": "Moldova",
    "population": 2996106.0,
    "gdp_pcap": 17488.86301,
-   "rating": 1345.20936,
+   "rating": 1345.3412,
    "world_rank": 152,
    "rated_at": "2026-11-16",
    "matches_rated": 306,
-   "change_since_2000": -81.98174,
-   "expected_rating": 1484.70722,
-   "rating_above_expected": -139.49785,
-   "residual_z": -0.554,
-   "r_squared": 0.24371,
+   "change_since_2000": -81.82533,
+   "expected_rating": 1484.72677,
+   "rating_above_expected": -139.38557,
+   "residual_z": -0.55172,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8367,15 +8367,15 @@
    "country_name": "Malta",
    "population": 545405.0,
    "gdp_pcap": 63314.49955,
-   "rating": 1334.91415,
+   "rating": 1335.01174,
    "world_rank": 153,
    "rated_at": "2026-11-16",
    "matches_rated": 456,
-   "change_since_2000": 134.44583,
-   "expected_rating": 1486.05147,
-   "rating_above_expected": -151.13732,
-   "residual_z": -0.60022,
-   "r_squared": 0.24371,
+   "change_since_2000": 134.54584,
+   "expected_rating": 1485.30045,
+   "rating_above_expected": -150.28871,
+   "residual_z": -0.59488,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8385,15 +8385,15 @@
    "country_name": "Lithuania",
    "population": 2830144.0,
    "gdp_pcap": 49761.39795,
-   "rating": 1332.45323,
+   "rating": 1332.39301,
    "world_rank": 154,
    "rated_at": "2026-11-16",
    "matches_rated": 435,
-   "change_since_2000": -48.05955,
-   "expected_rating": 1574.28392,
-   "rating_above_expected": -241.83069,
-   "residual_z": -0.9604,
-   "r_squared": 0.24371,
+   "change_since_2000": -48.11182,
+   "expected_rating": 1573.65978,
+   "rating_above_expected": -241.26677,
+   "residual_z": -0.95499,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8403,15 +8403,15 @@
    "country_name": "Congo, Rep.",
    "population": 6484437.0,
    "gdp_pcap": 6377.20603,
-   "rating": 1321.1595,
+   "rating": 1321.77411,
    "world_rank": 155,
    "rated_at": "2026-11-17",
    "matches_rated": 405,
-   "change_since_2000": -232.73636,
-   "expected_rating": 1446.08155,
-   "rating_above_expected": -124.92205,
-   "residual_z": -0.49611,
-   "r_squared": 0.24371,
+   "change_since_2000": -232.08555,
+   "expected_rating": 1446.71273,
+   "rating_above_expected": -124.93862,
+   "residual_z": -0.49454,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8421,33 +8421,15 @@
    "country_name": "Central African Republic",
    "population": 5513282.0,
    "gdp_pcap": 1135.80389,
-   "rating": 1310.06584,
+   "rating": 1309.86718,
    "world_rank": 156,
    "rated_at": "2026-11-16",
    "matches_rated": 142,
-   "change_since_2000": -66.089,
-   "expected_rating": 1281.19741,
-   "rating_above_expected": 28.86843,
-   "residual_z": 0.11465,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Yemen",
-   "team_code": "YEM",
-   "iso3": "YEM",
-   "country_name": "Yemen",
-   "population": 41773878.0,
-   "gdp_pcap": 1721.89143,
-   "rating": 1304.91627,
-   "world_rank": 157,
-   "rated_at": "2026-11-17",
-   "matches_rated": 270,
-   "change_since_2000": -15.62168,
-   "expected_rating": 1453.32418,
-   "rating_above_expected": -148.40792,
-   "residual_z": -0.58938,
-   "r_squared": 0.24371,
+   "change_since_2000": -66.19284,
+   "expected_rating": 1282.89407,
+   "rating_above_expected": 26.97312,
+   "residual_z": 0.10677,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8457,15 +8439,33 @@
    "country_name": "Hong Kong, China",
    "population": 7396076.0,
    "gdp_pcap": 68661.87297,
-   "rating": 1303.67546,
-   "world_rank": 158,
+   "rating": 1305.8981,
+   "world_rank": 157,
    "rated_at": "2026-10-03",
    "matches_rated": 439,
-   "change_since_2000": -38.57407,
-   "expected_rating": 1667.05798,
-   "rating_above_expected": -363.38252,
-   "residual_z": -1.44313,
-   "r_squared": 0.24371,
+   "change_since_2000": -36.40457,
+   "expected_rating": 1666.22284,
+   "rating_above_expected": -360.32474,
+   "residual_z": -1.42626,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Yemen",
+   "team_code": "YEM",
+   "iso3": "YEM",
+   "country_name": "Yemen",
+   "population": 41773878.0,
+   "gdp_pcap": 1721.89143,
+   "rating": 1302.25062,
+   "world_rank": 158,
+   "rated_at": "2026-11-17",
+   "matches_rated": 270,
+   "change_since_2000": -18.32329,
+   "expected_rating": 1454.73788,
+   "rating_above_expected": -152.48726,
+   "residual_z": -0.60358,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8475,33 +8475,15 @@
    "country_name": "Singapore",
    "population": 5870750.0,
    "gdp_pcap": 137905.9791,
-   "rating": 1289.88695,
+   "rating": 1296.25118,
    "world_rank": 159,
    "rated_at": "2026-11-17",
-   "matches_rated": 680,
-   "change_since_2000": -113.20472,
-   "expected_rating": 1713.93736,
-   "rating_above_expected": -424.05042,
-   "residual_z": -1.68406,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Philippines",
-   "team_code": "PHL",
-   "iso3": "PHL",
-   "country_name": "Philippines",
-   "population": 116786962.0,
-   "gdp_pcap": 11116.63775,
-   "rating": 1281.86745,
-   "world_rank": 160,
-   "rated_at": "2026-10-02",
-   "matches_rated": 347,
-   "change_since_2000": 326.4887,
-   "expected_rating": 1688.38405,
-   "rating_above_expected": -406.51659,
-   "residual_z": -1.61443,
-   "r_squared": 0.24371,
+   "matches_rated": 678,
+   "change_since_2000": -106.8723,
+   "expected_rating": 1712.67545,
+   "rating_above_expected": -416.42427,
+   "residual_z": -1.64831,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8511,15 +8493,33 @@
    "country_name": "Latvia",
    "population": 1853559.0,
    "gdp_pcap": 40852.07026,
-   "rating": 1278.57292,
-   "world_rank": 161,
+   "rating": 1278.621,
+   "world_rank": 160,
    "rated_at": "2026-11-15",
    "matches_rated": 464,
-   "change_since_2000": -124.56226,
-   "expected_rating": 1528.46009,
-   "rating_above_expected": -249.88717,
-   "residual_z": -0.99239,
-   "r_squared": 0.24371,
+   "change_since_2000": -124.50267,
+   "expected_rating": 1527.96307,
+   "rating_above_expected": -249.34207,
+   "residual_z": -0.98696,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Philippines",
+   "team_code": "PHL",
+   "iso3": "PHL",
+   "country_name": "Philippines",
+   "population": 116786962.0,
+   "gdp_pcap": 11116.63775,
+   "rating": 1276.76759,
+   "world_rank": 161,
+   "rated_at": "2026-10-02",
+   "matches_rated": 347,
+   "change_since_2000": 321.36921,
+   "expected_rating": 1688.63488,
+   "rating_above_expected": -411.86729,
+   "residual_z": -1.63027,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8529,11 +8529,11 @@
    "country_name": "Montserrat",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1270.17647,
+   "rating": 1269.92071,
    "world_rank": 162,
    "rated_at": "2026-10-06",
    "matches_rated": 66,
-   "change_since_2000": 25.85366,
+   "change_since_2000": 24.99422,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8547,11 +8547,11 @@
    "country_name": "St. Lucia",
    "population": 180149.0,
    "gdp_pcap": 25491.65151,
-   "rating": 1268.41057,
+   "rating": 1264.16131,
    "world_rank": 163,
    "rated_at": "2026-11-17",
    "matches_rated": 207,
-   "change_since_2000": -219.44697,
+   "change_since_2000": -223.79632,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8565,15 +8565,15 @@
    "country_name": "Eritrea",
    "population": 3607003.0,
    "gdp_pcap": 2441.67773,
-   "rating": 1261.36488,
+   "rating": 1261.21545,
    "world_rank": 164,
    "rated_at": "2026-11-16",
    "matches_rated": 75,
-   "change_since_2000": -156.33364,
-   "expected_rating": 1321.26161,
-   "rating_above_expected": -59.89673,
-   "residual_z": -0.23787,
-   "r_squared": 0.24371,
+   "change_since_2000": -156.43429,
+   "expected_rating": 1322.49214,
+   "rating_above_expected": -61.27669,
+   "residual_z": -0.24255,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8583,11 +8583,11 @@
    "country_name": "St. Kitts and Nevis",
    "population": 46922.0,
    "gdp_pcap": 32676.06378,
-   "rating": 1259.41495,
+   "rating": 1259.84942,
    "world_rank": 165,
    "rated_at": "2026-11-13",
    "matches_rated": 196,
-   "change_since_2000": -171.41714,
+   "change_since_2000": -171.21481,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8601,15 +8601,15 @@
    "country_name": "India",
    "population": 1463865525.0,
    "gdp_pcap": 10607.6231,
-   "rating": 1250.1657,
+   "rating": 1253.08717,
    "world_rank": 166,
    "rated_at": "2026-11-15",
    "matches_rated": 525,
-   "change_since_2000": -65.85625,
-   "expected_rating": 1852.72039,
-   "rating_above_expected": -602.55469,
-   "residual_z": -2.39297,
-   "r_squared": 0.24371,
+   "change_since_2000": -62.9722,
+   "expected_rating": 1852.96699,
+   "rating_above_expected": -599.87982,
+   "residual_z": -2.37448,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8619,15 +8619,15 @@
    "country_name": "Eswatini",
    "population": 1256174.0,
    "gdp_pcap": 11069.57117,
-   "rating": 1244.85156,
+   "rating": 1243.68361,
    "world_rank": 167,
    "rated_at": "2026-11-15",
    "matches_rated": 278,
-   "change_since_2000": -61.89456,
-   "expected_rating": 1385.93194,
-   "rating_above_expected": -141.08038,
-   "residual_z": -0.56028,
-   "r_squared": 0.24371,
+   "change_since_2000": -63.12895,
+   "expected_rating": 1386.24475,
+   "rating_above_expected": -142.56114,
+   "residual_z": -0.56429,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8637,11 +8637,11 @@
    "country_name": "Grenada",
    "population": 117303.0,
    "gdp_pcap": 18821.06954,
-   "rating": 1228.8118,
+   "rating": 1229.96589,
    "world_rank": 168,
    "rated_at": "2026-11-16",
    "matches_rated": 247,
-   "change_since_2000": -212.96485,
+   "change_since_2000": -211.48854,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8655,15 +8655,15 @@
    "country_name": "South Sudan",
    "population": 12188788.0,
    "gdp_pcap": 716.249,
-   "rating": 1224.42352,
+   "rating": 1225.44617,
    "world_rank": 169,
    "rated_at": "2026-11-17",
    "matches_rated": 83,
    "change_since_2000": null,
-   "expected_rating": 1292.90244,
-   "rating_above_expected": -68.47892,
-   "residual_z": -0.27196,
-   "r_squared": 0.24371,
+   "expected_rating": 1294.87286,
+   "rating_above_expected": -69.42669,
+   "residual_z": -0.27481,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8673,11 +8673,11 @@
    "country_name": "Samoa",
    "population": 219306.0,
    "gdp_pcap": 7412.51789,
-   "rating": 1211.1644,
+   "rating": 1211.2566,
    "world_rank": 170,
    "rated_at": "2024-11-18",
    "matches_rated": 68,
-   "change_since_2000": -154.07239,
+   "change_since_2000": -153.98458,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8691,29 +8691,11 @@
    "country_name": "Aruba",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1210.56825,
+   "rating": 1210.3009,
    "world_rank": 171,
    "rated_at": "2026-10-06",
    "matches_rated": 144,
-   "change_since_2000": -5.51639,
-   "expected_rating": null,
-   "rating_above_expected": null,
-   "residual_z": null,
-   "r_squared": null,
-   "n_countries": null
-  },
-  {
-   "team": "Bermuda",
-   "team_code": "BMU",
-   "iso3": "BMU",
-   "country_name": "Bermuda",
-   "population": null,
-   "gdp_pcap": null,
-   "rating": 1201.69327,
-   "world_rank": 172,
-   "rated_at": "2026-11-13",
-   "matches_rated": 187,
-   "change_since_2000": -234.95153,
+   "change_since_2000": -5.81541,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8727,15 +8709,15 @@
    "country_name": "Chad",
    "population": 21003705.0,
    "gdp_pcap": 2645.81191,
-   "rating": 1197.37577,
-   "world_rank": 173,
+   "rating": 1199.68457,
+   "world_rank": 172,
    "rated_at": "2026-03-31",
    "matches_rated": 140,
-   "change_since_2000": -253.1173,
-   "expected_rating": 1445.85556,
-   "rating_above_expected": -248.47979,
-   "residual_z": -0.9868,
-   "r_squared": 0.24371,
+   "change_since_2000": -250.68175,
+   "expected_rating": 1447.01353,
+   "rating_above_expected": -247.32896,
+   "residual_z": -0.97899,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8745,11 +8727,29 @@
    "country_name": "Barbados",
    "population": 282623.0,
    "gdp_pcap": 21036.46289,
-   "rating": 1183.82328,
-   "world_rank": 174,
+   "rating": 1179.08031,
+   "world_rank": 173,
    "rated_at": "2026-11-17",
    "matches_rated": 281,
-   "change_since_2000": -263.67061,
+   "change_since_2000": -268.42402,
+   "expected_rating": null,
+   "rating_above_expected": null,
+   "residual_z": null,
+   "r_squared": null,
+   "n_countries": null
+  },
+  {
+   "team": "Bermuda",
+   "team_code": "BMU",
+   "iso3": "BMU",
+   "country_name": "Bermuda",
+   "population": null,
+   "gdp_pcap": null,
+   "rating": 1176.06222,
+   "world_rank": 174,
+   "rated_at": "2026-11-13",
+   "matches_rated": 187,
+   "change_since_2000": -260.9106,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8763,51 +8763,15 @@
    "country_name": "Belize",
    "population": 422924.0,
    "gdp_pcap": 13847.69431,
-   "rating": 1175.28664,
+   "rating": 1175.2594,
    "world_rank": 175,
    "rated_at": "2026-11-14",
    "matches_rated": 113,
-   "change_since_2000": -143.85012,
-   "expected_rating": 1333.3704,
-   "rating_above_expected": -158.08375,
-   "residual_z": -0.62781,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Mauritius",
-   "team_code": "MUS",
-   "iso3": "MUS",
-   "country_name": "Mauritius",
-   "population": 1268280.0,
-   "gdp_pcap": 28927.4972,
-   "rating": 1165.49922,
-   "world_rank": 176,
-   "rated_at": "2026-10-05",
-   "matches_rated": 289,
-   "change_since_2000": -215.57473,
-   "expected_rating": 1472.3484,
-   "rating_above_expected": -306.84918,
-   "residual_z": -1.21861,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Afghanistan",
-   "team_code": "AFG",
-   "iso3": "AFG",
-   "country_name": "Afghanistan",
-   "population": 43844111.0,
-   "gdp_pcap": 2092.54588,
-   "rating": 1157.59103,
-   "world_rank": 177,
-   "rated_at": "2026-06-10",
-   "matches_rated": 147,
-   "change_since_2000": -81.22503,
-   "expected_rating": 1473.95696,
-   "rating_above_expected": -316.36593,
-   "residual_z": -1.25641,
-   "r_squared": 0.24371,
+   "change_since_2000": -143.89868,
+   "expected_rating": 1333.55947,
+   "rating_above_expected": -158.30007,
+   "residual_z": -0.62659,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8817,16 +8781,70 @@
    "country_name": "Sao Tome and Principe",
    "population": 240254.0,
    "gdp_pcap": 5681.95489,
-   "rating": 1155.03056,
-   "world_rank": 178,
+   "rating": 1170.88529,
+   "world_rank": 176,
    "rated_at": "2026-09-23",
    "matches_rated": 74,
-   "change_since_2000": -195.91498,
+   "change_since_2000": -179.73693,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
    "r_squared": null,
    "n_countries": null
+  },
+  {
+   "team": "Afghanistan",
+   "team_code": "AFG",
+   "iso3": "AFG",
+   "country_name": "Afghanistan",
+   "population": 43844111.0,
+   "gdp_pcap": 2092.54588,
+   "rating": 1159.26153,
+   "world_rank": 177,
+   "rated_at": "2026-06-10",
+   "matches_rated": 147,
+   "change_since_2000": -79.57893,
+   "expected_rating": 1475.24988,
+   "rating_above_expected": -315.98834,
+   "residual_z": -1.25076,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Mauritius",
+   "team_code": "MUS",
+   "iso3": "MUS",
+   "country_name": "Mauritius",
+   "population": 1268280.0,
+   "gdp_pcap": 28927.4972,
+   "rating": 1155.82442,
+   "world_rank": 178,
+   "rated_at": "2026-10-05",
+   "matches_rated": 289,
+   "change_since_2000": -225.14352,
+   "expected_rating": 1472.06908,
+   "rating_above_expected": -316.24466,
+   "residual_z": -1.25178,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Nepal",
+   "team_code": "NPL",
+   "iso3": "NPL",
+   "country_name": "Nepal",
+   "population": 29618118.0,
+   "gdp_pcap": 5329.63699,
+   "rating": 1141.80918,
+   "world_rank": 179,
+   "rated_at": "2025-11-18",
+   "matches_rated": 271,
+   "change_since_2000": 64.48862,
+   "expected_rating": 1532.01851,
+   "rating_above_expected": -390.20932,
+   "residual_z": -1.54455,
+   "r_squared": 0.24119,
+   "n_countries": 174
   },
   {
    "team": "Myanmar",
@@ -8835,15 +8853,15 @@
    "country_name": "Myanmar",
    "population": 54850648.0,
    "gdp_pcap": 5493.95419,
-   "rating": 1140.83783,
-   "world_rank": 179,
+   "rating": 1137.29953,
+   "world_rank": 180,
    "rated_at": "2026-09-27",
    "matches_rated": 503,
-   "change_since_2000": -168.49198,
-   "expected_rating": 1575.07925,
-   "rating_above_expected": -434.24142,
-   "residual_z": -1.72453,
-   "r_squared": 0.24371,
+   "change_since_2000": -172.05695,
+   "expected_rating": 1575.77434,
+   "rating_above_expected": -438.47481,
+   "residual_z": -1.73559,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8853,15 +8871,15 @@
    "country_name": "Pakistan",
    "population": 255219554.0,
    "gdp_pcap": 5717.17543,
-   "rating": 1130.46566,
-   "world_rank": 180,
+   "rating": 1131.58465,
+   "world_rank": 181,
    "rated_at": "2026-11-14",
    "matches_rated": 259,
-   "change_since_2000": 74.65624,
-   "expected_rating": 1681.10955,
-   "rating_above_expected": -550.64389,
-   "residual_z": -2.18681,
-   "r_squared": 0.24371,
+   "change_since_2000": 75.74675,
+   "expected_rating": 1681.75996,
+   "rating_above_expected": -550.17531,
+   "residual_z": -2.17773,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8871,11 +8889,11 @@
    "country_name": "Andorra",
    "population": 82904.0,
    "gdp_pcap": 67385.01529,
-   "rating": 1129.3276,
-   "world_rank": 181,
+   "rating": 1129.36771,
+   "world_rank": 182,
    "rated_at": "2026-11-16",
    "matches_rated": 235,
-   "change_since_2000": -95.42427,
+   "change_since_2000": -95.38134,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8889,11 +8907,11 @@
    "country_name": "Dominica",
    "population": 65871.0,
    "gdp_pcap": 19949.18463,
-   "rating": 1125.80837,
-   "world_rank": 182,
+   "rating": 1125.69577,
+   "world_rank": 183,
    "rated_at": "2026-11-17",
    "matches_rated": 186,
-   "change_since_2000": -216.41124,
+   "change_since_2000": -216.61162,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8907,8 +8925,8 @@
    "country_name": "Gibraltar",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1118.58379,
-   "world_rank": 183,
+   "rating": 1118.89788,
+   "world_rank": 184,
    "rated_at": "2026-11-16",
    "matches_rated": 114,
    "change_since_2000": null,
@@ -8925,11 +8943,11 @@
    "country_name": "Antigua and Barbuda",
    "population": 94209.0,
    "gdp_pcap": 30870.84372,
-   "rating": 1113.34235,
-   "world_rank": 184,
+   "rating": 1113.10356,
+   "world_rank": 185,
    "rated_at": "2026-10-06",
    "matches_rated": 207,
-   "change_since_2000": -221.19948,
+   "change_since_2000": -221.6047,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8943,11 +8961,11 @@
    "country_name": "Cook Is",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1103.43049,
-   "world_rank": 185,
+   "rating": 1103.55362,
+   "world_rank": 186,
    "rated_at": "2026-11-16",
    "matches_rated": 54,
-   "change_since_2000": -187.20688,
+   "change_since_2000": -187.0975,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -8961,15 +8979,15 @@
    "country_name": "Bangladesh",
    "population": 175686899.0,
    "gdp_pcap": 8950.44644,
-   "rating": 1095.5671,
-   "world_rank": 186,
+   "rating": 1095.25137,
+   "world_rank": 187,
    "rated_at": "2026-11-14",
-   "matches_rated": 316,
-   "change_since_2000": -139.88631,
-   "expected_rating": 1696.24641,
-   "rating_above_expected": -600.67931,
-   "residual_z": -2.38552,
-   "r_squared": 0.24371,
+   "matches_rated": 314,
+   "change_since_2000": -140.23001,
+   "expected_rating": 1696.62547,
+   "rating_above_expected": -601.3741,
+   "residual_z": -2.38039,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -8979,33 +8997,15 @@
    "country_name": "Djibouti",
    "population": 1184076.0,
    "gdp_pcap": 7352.87525,
-   "rating": 1095.0599,
-   "world_rank": 187,
+   "rating": 1094.94413,
+   "world_rank": 188,
    "rated_at": "2026-03-29",
    "matches_rated": 112,
-   "change_since_2000": -110.39088,
-   "expected_rating": 1345.46062,
-   "rating_above_expected": -250.40072,
-   "residual_z": -0.99443,
-   "r_squared": 0.24371,
-   "n_countries": 174
-  },
-  {
-   "team": "Nepal",
-   "team_code": "NPL",
-   "iso3": "NPL",
-   "country_name": "Nepal",
-   "population": 29618118.0,
-   "gdp_pcap": 5329.63699,
-   "rating": 1084.69738,
-   "world_rank": 188,
-   "rated_at": "2025-11-18",
-   "matches_rated": 271,
-   "change_since_2000": 7.401,
-   "expected_rating": 1531.29663,
-   "rating_above_expected": -446.59925,
-   "residual_z": -1.77361,
-   "r_squared": 0.24371,
+   "change_since_2000": -110.59976,
+   "expected_rating": 1346.02634,
+   "rating_above_expected": -251.08221,
+   "residual_z": -0.99385,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9015,15 +9015,15 @@
    "country_name": "Somalia",
    "population": 19654739.0,
    "gdp_pcap": 1462.56236,
-   "rating": 1080.94605,
+   "rating": 1080.18137,
    "world_rank": 189,
    "rated_at": "2026-11-16",
    "matches_rated": 121,
-   "change_since_2000": -156.6095,
-   "expected_rating": 1388.49767,
-   "rating_above_expected": -307.55162,
-   "residual_z": -1.2214,
-   "r_squared": 0.24371,
+   "change_since_2000": -157.3731,
+   "expected_rating": 1390.02184,
+   "rating_above_expected": -309.84047,
+   "residual_z": -1.22643,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9033,15 +9033,15 @@
    "country_name": "Cambodia",
    "population": 17847982.0,
    "gdp_pcap": 7412.02083,
-   "rating": 1056.29694,
+   "rating": 1056.73703,
    "world_rank": 190,
    "rated_at": "2026-10-03",
    "matches_rated": 296,
-   "change_since_2000": -40.17288,
-   "expected_rating": 1526.9907,
-   "rating_above_expected": -470.69376,
-   "residual_z": -1.8693,
-   "r_squared": 0.24371,
+   "change_since_2000": -39.75921,
+   "expected_rating": 1527.51595,
+   "rating_above_expected": -470.77892,
+   "residual_z": -1.86346,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9051,11 +9051,11 @@
    "country_name": "Tonga",
    "population": 103742.0,
    "gdp_pcap": 7839.22918,
-   "rating": 1041.26982,
+   "rating": 1041.27109,
    "world_rank": 191,
    "rated_at": "2024-09-09",
    "matches_rated": 62,
-   "change_since_2000": -290.93974,
+   "change_since_2000": -290.94496,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9069,15 +9069,15 @@
    "country_name": "Taiwan",
    "population": 23112793.0,
    "gdp_pcap": 84082.037,
-   "rating": 1033.41273,
+   "rating": 1030.61304,
    "world_rank": 192,
    "rated_at": "2026-11-14",
    "matches_rated": 236,
-   "change_since_2000": -173.73341,
-   "expected_rating": 1761.09191,
-   "rating_above_expected": -727.67918,
-   "residual_z": -2.88988,
-   "r_squared": 0.24371,
+   "change_since_2000": -176.55409,
+   "expected_rating": 1760.11698,
+   "rating_above_expected": -729.50395,
+   "residual_z": -2.88756,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9087,15 +9087,15 @@
    "country_name": "Sri Lanka",
    "population": 23229470.0,
    "gdp_pcap": 14379.8147,
-   "rating": 1012.59714,
+   "rating": 1013.15998,
    "world_rank": 193,
    "rated_at": "2026-11-11",
    "matches_rated": 259,
-   "change_since_2000": -100.89671,
-   "expected_rating": 1603.73343,
-   "rating_above_expected": -591.13629,
-   "residual_z": -2.34762,
-   "r_squared": 0.24371,
+   "change_since_2000": -100.35721,
+   "expected_rating": 1603.84679,
+   "rating_above_expected": -590.68681,
+   "residual_z": -2.33809,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9105,11 +9105,11 @@
    "country_name": "Cayman Islands",
    "population": null,
    "gdp_pcap": null,
-   "rating": 1001.77634,
+   "rating": 1001.63672,
    "world_rank": 194,
    "rated_at": "2026-11-17",
    "matches_rated": 109,
-   "change_since_2000": -330.08373,
+   "change_since_2000": -330.24464,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9123,11 +9123,11 @@
    "country_name": "Seychelles",
    "population": 132779.0,
    "gdp_pcap": 30802.63006,
-   "rating": 974.66142,
+   "rating": 974.57074,
    "world_rank": 195,
    "rated_at": "2026-09-30",
    "matches_rated": 164,
-   "change_since_2000": -333.30582,
+   "change_since_2000": -333.5769,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9141,15 +9141,15 @@
    "country_name": "Maldives",
    "population": 529676.0,
    "gdp_pcap": 24629.31592,
-   "rating": 950.76514,
+   "rating": 951.16336,
    "world_rank": 196,
    "rated_at": "2026-11-11",
    "matches_rated": 233,
-   "change_since_2000": -176.41939,
-   "expected_rating": 1399.78974,
-   "rating_above_expected": -449.0246,
-   "residual_z": -1.78324,
-   "r_squared": 0.24371,
+   "change_since_2000": -176.04864,
+   "expected_rating": 1399.62099,
+   "rating_above_expected": -448.45763,
+   "residual_z": -1.77511,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9159,11 +9159,29 @@
    "country_name": "Liechtenstein",
    "population": 40128.0,
    "gdp_pcap": null,
-   "rating": 949.90347,
+   "rating": 949.85225,
    "world_rank": 197,
    "rated_at": "2026-11-16",
    "matches_rated": 265,
-   "change_since_2000": -217.29087,
+   "change_since_2000": -217.3392,
+   "expected_rating": null,
+   "rating_above_expected": null,
+   "residual_z": null,
+   "r_squared": null,
+   "n_countries": null
+  },
+  {
+   "team": "Turks and Caicos Islands",
+   "team_code": "TCA",
+   "iso3": "TCA",
+   "country_name": "Turks and Caicos Islands",
+   "population": null,
+   "gdp_pcap": null,
+   "rating": 944.62469,
+   "world_rank": 198,
+   "rated_at": "2026-10-06",
+   "matches_rated": 46,
+   "change_since_2000": -440.18247,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9177,34 +9195,16 @@
    "country_name": "Mongolia",
    "population": 3517100.0,
    "gdp_pcap": 18091.8807,
-   "rating": 947.90771,
-   "world_rank": 198,
+   "rating": 939.54957,
+   "world_rank": 199,
    "rated_at": "2026-06-05",
    "matches_rated": 94,
-   "change_since_2000": -368.37553,
-   "expected_rating": 1498.4197,
-   "rating_above_expected": -550.51199,
-   "residual_z": -2.18629,
-   "r_squared": 0.24371,
+   "change_since_2000": -376.74616,
+   "expected_rating": 1498.41626,
+   "rating_above_expected": -558.86669,
+   "residual_z": -2.21213,
+   "r_squared": 0.24119,
    "n_countries": 174
-  },
-  {
-   "team": "Turks and Caicos Islands",
-   "team_code": "TCA",
-   "iso3": "TCA",
-   "country_name": "Turks and Caicos Islands",
-   "population": null,
-   "gdp_pcap": null,
-   "rating": 945.1264,
-   "world_rank": 199,
-   "rated_at": "2026-10-06",
-   "matches_rated": 46,
-   "change_since_2000": -439.61592,
-   "expected_rating": null,
-   "rating_above_expected": null,
-   "residual_z": null,
-   "r_squared": null,
-   "n_countries": null
   },
   {
    "team": "United States Virgin Islands",
@@ -9213,11 +9213,11 @@
    "country_name": "Virgin Islands (U.S.)",
    "population": null,
    "gdp_pcap": null,
-   "rating": 928.54152,
+   "rating": 927.91714,
    "world_rank": 200,
    "rated_at": "2026-09-29",
    "matches_rated": 68,
-   "change_since_2000": -421.54173,
+   "change_since_2000": -422.2725,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9231,11 +9231,11 @@
    "country_name": "Guam",
    "population": null,
    "gdp_pcap": null,
-   "rating": 920.66995,
+   "rating": 922.8294,
    "world_rank": 201,
    "rated_at": "2026-06-06",
    "matches_rated": 100,
-   "change_since_2000": -188.85697,
+   "change_since_2000": -186.70903,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9249,11 +9249,11 @@
    "country_name": "American Samoa",
    "population": null,
    "gdp_pcap": null,
-   "rating": 919.95551,
+   "rating": 920.32272,
    "world_rank": 202,
    "rated_at": "2026-03-28",
    "matches_rated": 50,
-   "change_since_2000": -283.46601,
+   "change_since_2000": -283.10356,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9267,34 +9267,16 @@
    "country_name": "British Virgin Islands",
    "population": null,
    "gdp_pcap": null,
-   "rating": 916.49713,
+   "rating": 916.43125,
    "world_rank": 203,
    "rated_at": "2026-10-04",
    "matches_rated": 107,
-   "change_since_2000": -309.24283,
+   "change_since_2000": -310.98133,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
    "r_squared": null,
    "n_countries": null
-  },
-  {
-   "team": "Laos",
-   "team_code": "LAO",
-   "iso3": "LAO",
-   "country_name": "Lao",
-   "population": 7873046.0,
-   "gdp_pcap": 8943.6912,
-   "rating": 909.83307,
-   "world_rank": 204,
-   "rated_at": "2026-09-27",
-   "matches_rated": 225,
-   "change_since_2000": -200.04686,
-   "expected_rating": 1489.21577,
-   "rating_above_expected": -579.3827,
-   "residual_z": -2.30094,
-   "r_squared": 0.24371,
-   "n_countries": 174
   },
   {
    "team": "Bahamas",
@@ -9303,15 +9285,33 @@
    "country_name": "Bahamas",
    "population": 403033.0,
    "gdp_pcap": 37464.41295,
-   "rating": 908.17457,
-   "world_rank": 205,
+   "rating": 908.12107,
+   "world_rank": 204,
    "rated_at": "2026-09-29",
    "matches_rated": 65,
-   "change_since_2000": -424.21263,
-   "expected_rating": 1419.03365,
-   "rating_above_expected": -510.85909,
-   "residual_z": -2.02881,
-   "r_squared": 0.24371,
+   "change_since_2000": -424.03717,
+   "expected_rating": 1418.60998,
+   "rating_above_expected": -510.48891,
+   "residual_z": -2.02064,
+   "r_squared": 0.24119,
+   "n_countries": 174
+  },
+  {
+   "team": "Laos",
+   "team_code": "LAO",
+   "iso3": "LAO",
+   "country_name": "Lao",
+   "population": 7873046.0,
+   "gdp_pcap": 8943.6912,
+   "rating": 905.17857,
+   "world_rank": 205,
+   "rated_at": "2026-09-27",
+   "matches_rated": 225,
+   "change_since_2000": -204.72327,
+   "expected_rating": 1489.63597,
+   "rating_above_expected": -584.45739,
+   "residual_z": -2.31343,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9321,11 +9321,29 @@
    "country_name": "San Marino",
    "population": 33572.0,
    "gdp_pcap": 78126.26324,
-   "rating": 890.41469,
+   "rating": 891.09854,
    "world_rank": 206,
    "rated_at": "2026-11-15",
    "matches_rated": 231,
-   "change_since_2000": -205.17946,
+   "change_since_2000": -204.50258,
+   "expected_rating": null,
+   "rating_above_expected": null,
+   "residual_z": null,
+   "r_squared": null,
+   "n_countries": null
+  },
+  {
+   "team": "Anguilla",
+   "team_code": "AIA",
+   "iso3": "AIA",
+   "country_name": "Anguilla",
+   "population": null,
+   "gdp_pcap": null,
+   "rating": 865.31246,
+   "world_rank": 207,
+   "rated_at": "2026-10-04",
+   "matches_rated": 76,
+   "change_since_2000": -241.7455,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9339,34 +9357,16 @@
    "country_name": "Timor-Leste",
    "population": 1418517.0,
    "gdp_pcap": 4352.93562,
-   "rating": 872.13582,
-   "world_rank": 207,
+   "rating": 840.53159,
+   "world_rank": 208,
    "rated_at": "2026-09-30",
    "matches_rated": 92,
    "change_since_2000": null,
-   "expected_rating": 1310.68807,
-   "rating_above_expected": -438.55225,
-   "residual_z": -1.74165,
-   "r_squared": 0.24371,
+   "expected_rating": 1311.5745,
+   "rating_above_expected": -471.04291,
+   "residual_z": -1.86451,
+   "r_squared": 0.24119,
    "n_countries": 174
-  },
-  {
-   "team": "Anguilla",
-   "team_code": "AIA",
-   "iso3": "AIA",
-   "country_name": "Anguilla",
-   "population": null,
-   "gdp_pcap": null,
-   "rating": 865.51952,
-   "world_rank": 208,
-   "rated_at": "2026-10-04",
-   "matches_rated": 76,
-   "change_since_2000": -244.38734,
-   "expected_rating": null,
-   "rating_above_expected": null,
-   "residual_z": null,
-   "r_squared": null,
-   "n_countries": null
   },
   {
    "team": "Brunei",
@@ -9375,15 +9375,15 @@
    "country_name": "Brunei",
    "population": 466330.0,
    "gdp_pcap": 82692.81626,
-   "rating": 843.14194,
+   "rating": 839.34822,
    "world_rank": 209,
    "rated_at": "2026-11-17",
    "matches_rated": 140,
-   "change_since_2000": -131.54824,
-   "expected_rating": 1499.45557,
-   "rating_above_expected": -656.31363,
-   "residual_z": -2.60646,
-   "r_squared": 0.24371,
+   "change_since_2000": -135.36122,
+   "expected_rating": 1498.54203,
+   "rating_above_expected": -659.19381,
+   "residual_z": -2.60925,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9393,15 +9393,15 @@
    "country_name": "Bhutan",
    "population": 796682.0,
    "gdp_pcap": 16920.9576,
-   "rating": 837.40829,
+   "rating": 839.0268,
    "world_rank": 210,
    "rated_at": "2026-11-14",
    "matches_rated": 112,
-   "change_since_2000": -258.4114,
-   "expected_rating": 1393.47493,
-   "rating_above_expected": -556.06664,
-   "residual_z": -2.20835,
-   "r_squared": 0.24371,
+   "change_since_2000": -256.80918,
+   "expected_rating": 1393.53218,
+   "rating_above_expected": -554.50538,
+   "residual_z": -2.19487,
+   "r_squared": 0.24119,
    "n_countries": 174
   },
   {
@@ -9411,11 +9411,11 @@
    "country_name": "Macao, China",
    "population": null,
    "gdp_pcap": null,
-   "rating": 791.67449,
+   "rating": 797.44795,
    "world_rank": 211,
    "rated_at": "2026-03-29",
    "matches_rated": 140,
-   "change_since_2000": -381.50546,
+   "change_since_2000": -375.76039,
    "expected_rating": null,
    "rating_above_expected": null,
    "residual_z": null,
@@ -9427,1837 +9427,1837 @@
   {
    "team": "Argentina",
    "year": 1990,
-   "rating": 1807.55777
+   "rating": 1807.67368
   },
   {
    "team": "Argentina",
    "year": 1991,
-   "rating": 1919.02387
+   "rating": 1918.99309
   },
   {
    "team": "Argentina",
    "year": 1992,
-   "rating": 1988.38282
+   "rating": 1988.35916
   },
   {
    "team": "Argentina",
    "year": 1993,
-   "rating": 1896.32271
+   "rating": 1896.33722
   },
   {
    "team": "Argentina",
    "year": 1994,
-   "rating": 1846.67196
+   "rating": 1846.65078
   },
   {
    "team": "Argentina",
    "year": 1995,
-   "rating": 1818.81473
+   "rating": 1818.84439
   },
   {
    "team": "Argentina",
    "year": 1996,
-   "rating": 1759.49751
+   "rating": 1759.50182
   },
   {
    "team": "Argentina",
    "year": 1997,
-   "rating": 1795.63239
+   "rating": 1795.61483
   },
   {
    "team": "Argentina",
    "year": 1998,
-   "rating": 1903.53925
+   "rating": 1903.55275
   },
   {
    "team": "Argentina",
    "year": 1999,
-   "rating": 1908.08446
+   "rating": 1908.11194
   },
   {
    "team": "Argentina",
    "year": 2000,
-   "rating": 1979.111
+   "rating": 1979.15334
   },
   {
    "team": "Argentina",
    "year": 2001,
-   "rating": 2002.43662
+   "rating": 2002.48766
   },
   {
    "team": "Argentina",
    "year": 2002,
-   "rating": 1983.77304
+   "rating": 1983.81163
   },
   {
    "team": "Argentina",
    "year": 2003,
-   "rating": 2013.47446
+   "rating": 2013.52812
   },
   {
    "team": "Argentina",
    "year": 2004,
-   "rating": 2034.12322
+   "rating": 2034.19036
   },
   {
    "team": "Argentina",
    "year": 2005,
-   "rating": 1951.06595
+   "rating": 1951.11738
   },
   {
    "team": "Argentina",
    "year": 2006,
-   "rating": 2002.19382
+   "rating": 2002.22563
   },
   {
    "team": "Argentina",
    "year": 2007,
-   "rating": 2038.45836
+   "rating": 2038.50381
   },
   {
    "team": "Argentina",
    "year": 2008,
-   "rating": 2000.52253
+   "rating": 2000.56483
   },
   {
    "team": "Argentina",
    "year": 2009,
-   "rating": 1926.38168
+   "rating": 1926.42111
   },
   {
    "team": "Argentina",
    "year": 2010,
-   "rating": 2029.11975
+   "rating": 2029.11998
   },
   {
    "team": "Argentina",
    "year": 2011,
-   "rating": 1961.55155
+   "rating": 1961.56235
   },
   {
    "team": "Argentina",
    "year": 2012,
-   "rating": 2050.62184
+   "rating": 2050.51076
   },
   {
    "team": "Argentina",
    "year": 2013,
-   "rating": 2057.42068
+   "rating": 2057.37073
   },
   {
    "team": "Argentina",
    "year": 2014,
-   "rating": 2089.51405
+   "rating": 2089.47848
   },
   {
    "team": "Argentina",
    "year": 2015,
-   "rating": 2067.86331
+   "rating": 2067.74939
   },
   {
    "team": "Argentina",
    "year": 2016,
-   "rating": 2098.62087
+   "rating": 2098.04139
   },
   {
    "team": "Argentina",
    "year": 2017,
-   "rating": 2044.46166
+   "rating": 2043.83915
   },
   {
    "team": "Argentina",
    "year": 2018,
-   "rating": 1969.21262
+   "rating": 1968.87154
   },
   {
    "team": "Argentina",
    "year": 2019,
-   "rating": 2033.49665
+   "rating": 2032.99609
   },
   {
    "team": "Argentina",
    "year": 2020,
-   "rating": 2055.89811
+   "rating": 2055.39206
   },
   {
    "team": "Argentina",
    "year": 2021,
-   "rating": 2162.43047
+   "rating": 2161.88712
   },
   {
    "team": "Argentina",
    "year": 2022,
-   "rating": 2197.40055
+   "rating": 2197.04304
   },
   {
    "team": "Argentina",
    "year": 2023,
-   "rating": 2195.8675
+   "rating": 2195.51893
   },
   {
    "team": "Argentina",
    "year": 2024,
-   "rating": 2172.35757
+   "rating": 2172.01621
   },
   {
    "team": "Argentina",
    "year": 2025,
-   "rating": 2178.58301
+   "rating": 2178.23917
   },
   {
    "team": "Argentina",
    "year": 2026,
-   "rating": 2227.38538
+   "rating": 2227.77754
   },
   {
    "team": "Belgium",
    "year": 1990,
-   "rating": 1762.79294
+   "rating": 1762.79378
   },
   {
    "team": "Belgium",
    "year": 1991,
-   "rating": 1759.54502
+   "rating": 1759.54785
   },
   {
    "team": "Belgium",
    "year": 1992,
-   "rating": 1797.32184
+   "rating": 1797.32542
   },
   {
    "team": "Belgium",
    "year": 1993,
-   "rating": 1764.26438
+   "rating": 1764.26821
   },
   {
    "team": "Belgium",
    "year": 1994,
-   "rating": 1715.93413
+   "rating": 1715.94304
   },
   {
    "team": "Belgium",
    "year": 1995,
-   "rating": 1735.18355
+   "rating": 1735.20853
   },
   {
    "team": "Belgium",
    "year": 1996,
-   "rating": 1714.60575
+   "rating": 1714.62289
   },
   {
    "team": "Belgium",
    "year": 1997,
-   "rating": 1758.94511
+   "rating": 1758.96479
   },
   {
    "team": "Belgium",
    "year": 1998,
-   "rating": 1787.22465
+   "rating": 1787.25513
   },
   {
    "team": "Belgium",
    "year": 1999,
-   "rating": 1771.69064
+   "rating": 1771.71955
   },
   {
    "team": "Belgium",
    "year": 2000,
-   "rating": 1760.78326
+   "rating": 1760.80659
   },
   {
    "team": "Belgium",
    "year": 2001,
-   "rating": 1813.22663
+   "rating": 1813.25134
   },
   {
    "team": "Belgium",
    "year": 2002,
-   "rating": 1786.65141
+   "rating": 1786.65928
   },
   {
    "team": "Belgium",
    "year": 2003,
-   "rating": 1806.88368
+   "rating": 1806.89518
   },
   {
    "team": "Belgium",
    "year": 2004,
-   "rating": 1727.80733
+   "rating": 1727.82457
   },
   {
    "team": "Belgium",
    "year": 2005,
-   "rating": 1704.65789
+   "rating": 1704.67283
   },
   {
    "team": "Belgium",
    "year": 2006,
-   "rating": 1681.15982
+   "rating": 1681.17463
   },
   {
    "team": "Belgium",
    "year": 2007,
-   "rating": 1651.95163
+   "rating": 1651.9662
   },
   {
    "team": "Belgium",
    "year": 2008,
-   "rating": 1646.99666
+   "rating": 1647.00905
   },
   {
    "team": "Belgium",
    "year": 2009,
-   "rating": 1605.08922
+   "rating": 1605.07016
   },
   {
    "team": "Belgium",
    "year": 2010,
-   "rating": 1637.66951
+   "rating": 1637.65405
   },
   {
    "team": "Belgium",
    "year": 2011,
-   "rating": 1704.39518
+   "rating": 1704.37944
   },
   {
    "team": "Belgium",
    "year": 2012,
-   "rating": 1805.1722
+   "rating": 1805.15754
   },
   {
    "team": "Belgium",
    "year": 2013,
-   "rating": 1857.51327
+   "rating": 1857.5044
   },
   {
    "team": "Belgium",
    "year": 2014,
-   "rating": 1932.79759
+   "rating": 1932.79835
   },
   {
    "team": "Belgium",
    "year": 2015,
-   "rating": 1959.57374
+   "rating": 1959.57041
   },
   {
    "team": "Belgium",
    "year": 2016,
-   "rating": 1939.06931
+   "rating": 1939.08716
   },
   {
    "team": "Belgium",
    "year": 2017,
-   "rating": 1964.70216
+   "rating": 1964.17158
   },
   {
    "team": "Belgium",
    "year": 2018,
-   "rating": 2085.07944
+   "rating": 2084.84808
   },
   {
    "team": "Belgium",
    "year": 2019,
-   "rating": 2132.80787
+   "rating": 2132.50879
   },
   {
    "team": "Belgium",
    "year": 2020,
-   "rating": 2159.23182
+   "rating": 2158.99153
   },
   {
    "team": "Belgium",
    "year": 2021,
-   "rating": 2129.34449
+   "rating": 2129.13615
   },
   {
    "team": "Belgium",
    "year": 2022,
-   "rating": 2003.15508
+   "rating": 2003.00253
   },
   {
    "team": "Belgium",
    "year": 2023,
-   "rating": 2042.5315
+   "rating": 2042.42384
   },
   {
    "team": "Belgium",
    "year": 2024,
-   "rating": 1902.50505
+   "rating": 1902.37377
   },
   {
    "team": "Belgium",
    "year": 2025,
-   "rating": 1900.2777
+   "rating": 1900.16163
   },
   {
    "team": "Belgium",
    "year": 2026,
-   "rating": 2059.63497
+   "rating": 2059.6622
   },
   {
    "team": "Brazil",
    "year": 1990,
-   "rating": 1912.32299
+   "rating": 1914.26878
   },
   {
    "team": "Brazil",
    "year": 1991,
-   "rating": 1888.44386
+   "rating": 1889.26211
   },
   {
    "team": "Brazil",
    "year": 1992,
-   "rating": 1925.84496
+   "rating": 1926.46283
   },
   {
    "team": "Brazil",
    "year": 1993,
-   "rating": 1884.82865
+   "rating": 1885.15292
   },
   {
    "team": "Brazil",
    "year": 1994,
-   "rating": 2018.12674
+   "rating": 2018.3133
   },
   {
    "team": "Brazil",
    "year": 1995,
-   "rating": 2075.70797
+   "rating": 2075.84773
   },
   {
    "team": "Brazil",
    "year": 1996,
-   "rating": 2037.04472
+   "rating": 2037.26964
   },
   {
    "team": "Brazil",
    "year": 1997,
-   "rating": 2166.67743
+   "rating": 2166.82774
   },
   {
    "team": "Brazil",
    "year": 1998,
-   "rating": 2035.69046
+   "rating": 2035.77998
   },
   {
    "team": "Brazil",
    "year": 1999,
-   "rating": 2089.13062
+   "rating": 2089.1989
   },
   {
    "team": "Brazil",
    "year": 2000,
-   "rating": 2013.20759
+   "rating": 2013.26983
   },
   {
    "team": "Brazil",
    "year": 2001,
-   "rating": 1837.97453
+   "rating": 1838.07021
   },
   {
    "team": "Brazil",
    "year": 2002,
-   "rating": 2068.7751
+   "rating": 2068.84458
   },
   {
    "team": "Brazil",
    "year": 2003,
-   "rating": 2006.73946
+   "rating": 2006.81529
   },
   {
    "team": "Brazil",
    "year": 2004,
-   "rating": 1987.51278
+   "rating": 1987.58209
   },
   {
    "team": "Brazil",
    "year": 2005,
-   "rating": 2045.90258
+   "rating": 2045.95436
   },
   {
    "team": "Brazil",
    "year": 2006,
-   "rating": 2106.45045
+   "rating": 2106.49229
   },
   {
    "team": "Brazil",
    "year": 2007,
-   "rating": 2104.13093
+   "rating": 2104.17809
   },
   {
    "team": "Brazil",
    "year": 2008,
-   "rating": 2044.13337
+   "rating": 2044.18142
   },
   {
    "team": "Brazil",
    "year": 2009,
-   "rating": 2134.65513
+   "rating": 2134.69106
   },
   {
    "team": "Brazil",
    "year": 2010,
-   "rating": 2129.52949
+   "rating": 2129.58761
   },
   {
    "team": "Brazil",
    "year": 2011,
-   "rating": 2093.25271
+   "rating": 2093.29548
   },
   {
    "team": "Brazil",
    "year": 2012,
-   "rating": 2100.4768
+   "rating": 2100.45752
   },
   {
    "team": "Brazil",
    "year": 2013,
-   "rating": 2172.52088
+   "rating": 2172.48398
   },
   {
    "team": "Brazil",
    "year": 2014,
-   "rating": 2077.01628
+   "rating": 2077.41535
   },
   {
    "team": "Brazil",
    "year": 2015,
-   "rating": 2079.2491
+   "rating": 2078.88706
   },
   {
    "team": "Brazil",
    "year": 2016,
-   "rating": 2135.33844
+   "rating": 2134.6889
   },
   {
    "team": "Brazil",
    "year": 2017,
-   "rating": 2157.94003
+   "rating": 2157.38825
   },
   {
    "team": "Brazil",
    "year": 2018,
-   "rating": 2183.5009
+   "rating": 2183.0839
   },
   {
    "team": "Brazil",
    "year": 2019,
-   "rating": 2127.81021
+   "rating": 2127.38441
   },
   {
    "team": "Brazil",
    "year": 2020,
-   "rating": 2184.52771
+   "rating": 2184.07581
   },
   {
    "team": "Brazil",
    "year": 2021,
-   "rating": 2205.38295
+   "rating": 2204.86464
   },
   {
    "team": "Brazil",
    "year": 2022,
-   "rating": 2194.03055
+   "rating": 2193.70264
   },
   {
    "team": "Brazil",
    "year": 2023,
-   "rating": 2074.05543
+   "rating": 2073.74605
   },
   {
    "team": "Brazil",
    "year": 2024,
-   "rating": 2063.1666
+   "rating": 2062.85122
   },
   {
    "team": "Brazil",
    "year": 2025,
-   "rating": 2046.7196
+   "rating": 2046.49658
   },
   {
    "team": "Brazil",
    "year": 2026,
-   "rating": 2059.8642
+   "rating": 2059.8383
   },
   {
    "team": "Colombia",
    "year": 1990,
-   "rating": 1730.62076
+   "rating": 1730.60948
   },
   {
    "team": "Colombia",
    "year": 1991,
-   "rating": 1722.73312
+   "rating": 1722.83539
   },
   {
    "team": "Colombia",
    "year": 1992,
-   "rating": 1736.67405
+   "rating": 1736.77256
   },
   {
    "team": "Colombia",
    "year": 1993,
-   "rating": 1888.65699
+   "rating": 1888.64159
   },
   {
    "team": "Colombia",
    "year": 1994,
-   "rating": 1863.49301
+   "rating": 1863.5687
   },
   {
    "team": "Colombia",
    "year": 1995,
-   "rating": 1815.4144
+   "rating": 1815.55207
   },
   {
    "team": "Colombia",
    "year": 1996,
-   "rating": 1853.77526
+   "rating": 1853.84616
   },
   {
    "team": "Colombia",
    "year": 1997,
-   "rating": 1747.94468
+   "rating": 1747.98188
   },
   {
    "team": "Colombia",
    "year": 1998,
-   "rating": 1718.96001
+   "rating": 1718.97029
   },
   {
    "team": "Colombia",
    "year": 1999,
-   "rating": 1770.14834
+   "rating": 1770.16446
   },
   {
    "team": "Colombia",
    "year": 2000,
-   "rating": 1751.12817
+   "rating": 1751.22022
   },
   {
    "team": "Colombia",
    "year": 2001,
-   "rating": 1876.02962
+   "rating": 1876.11014
   },
   {
    "team": "Colombia",
    "year": 2002,
-   "rating": 1864.04346
+   "rating": 1864.12342
   },
   {
    "team": "Colombia",
    "year": 2003,
-   "rating": 1719.99953
+   "rating": 1720.10251
   },
   {
    "team": "Colombia",
    "year": 2004,
-   "rating": 1813.00682
+   "rating": 1813.08683
   },
   {
    "team": "Colombia",
    "year": 2005,
-   "rating": 1789.8448
+   "rating": 1789.92037
   },
   {
    "team": "Colombia",
    "year": 2006,
-   "rating": 1817.62552
+   "rating": 1817.6909
   },
   {
    "team": "Colombia",
    "year": 2007,
-   "rating": 1862.48562
+   "rating": 1862.54955
   },
   {
    "team": "Colombia",
    "year": 2008,
-   "rating": 1774.37794
+   "rating": 1774.43505
   },
   {
    "team": "Colombia",
    "year": 2009,
-   "rating": 1790.2266
+   "rating": 1790.27659
   },
   {
    "team": "Colombia",
    "year": 2010,
-   "rating": 1797.17575
+   "rating": 1797.2394
   },
   {
    "team": "Colombia",
    "year": 2011,
-   "rating": 1812.19748
+   "rating": 1812.24981
   },
   {
    "team": "Colombia",
    "year": 2012,
-   "rating": 1944.67388
+   "rating": 1944.71749
   },
   {
    "team": "Colombia",
    "year": 2013,
-   "rating": 1973.88626
+   "rating": 1973.91956
   },
   {
    "team": "Colombia",
    "year": 2014,
-   "rating": 2061.95336
+   "rating": 2061.95972
   },
   {
    "team": "Colombia",
    "year": 2015,
-   "rating": 2001.72214
+   "rating": 2001.33249
   },
   {
    "team": "Colombia",
    "year": 2016,
-   "rating": 1982.89476
+   "rating": 1982.31919
   },
   {
    "team": "Colombia",
    "year": 2017,
-   "rating": 1984.18381
+   "rating": 1983.49657
   },
   {
    "team": "Colombia",
    "year": 2018,
-   "rating": 2019.90385
+   "rating": 2019.54331
   },
   {
    "team": "Colombia",
    "year": 2019,
-   "rating": 2051.99622
+   "rating": 2051.64781
   },
   {
    "team": "Colombia",
    "year": 2020,
-   "rating": 1961.53059
+   "rating": 1961.0883
   },
   {
    "team": "Colombia",
    "year": 2021,
-   "rating": 1966.61804
+   "rating": 1966.10479
   },
   {
    "team": "Colombia",
    "year": 2022,
-   "rating": 1983.70344
+   "rating": 1983.1933
   },
   {
    "team": "Colombia",
    "year": 2023,
-   "rating": 2047.05738
+   "rating": 2046.64441
   },
   {
    "team": "Colombia",
    "year": 2024,
-   "rating": 2045.76874
+   "rating": 2045.42524
   },
   {
    "team": "Colombia",
    "year": 2025,
-   "rating": 2071.06831
+   "rating": 2070.78615
   },
   {
    "team": "Colombia",
    "year": 2026,
-   "rating": 2061.96673
+   "rating": 2061.99494
   },
   {
    "team": "England",
    "year": 1990,
-   "rating": 1898.58373
+   "rating": 1898.62619
   },
   {
    "team": "England",
    "year": 1991,
-   "rating": 1911.27103
+   "rating": 1911.30494
   },
   {
    "team": "England",
    "year": 1992,
-   "rating": 1874.06912
+   "rating": 1874.11523
   },
   {
    "team": "England",
    "year": 1993,
-   "rating": 1818.14959
+   "rating": 1818.22093
   },
   {
    "team": "England",
    "year": 1994,
-   "rating": 1840.84845
+   "rating": 1840.90697
   },
   {
    "team": "England",
    "year": 1995,
-   "rating": 1820.34755
+   "rating": 1820.4242
   },
   {
    "team": "England",
    "year": 1996,
-   "rating": 1910.76032
+   "rating": 1910.8043
   },
   {
    "team": "England",
    "year": 1997,
-   "rating": 1958.82549
+   "rating": 1958.83512
   },
   {
    "team": "England",
    "year": 1998,
-   "rating": 1914.38989
+   "rating": 1914.39441
   },
   {
    "team": "England",
    "year": 1999,
-   "rating": 1878.44182
+   "rating": 1878.42265
   },
   {
    "team": "England",
    "year": 2000,
-   "rating": 1822.35772
+   "rating": 1822.35324
   },
   {
    "team": "England",
    "year": 2001,
-   "rating": 1905.75321
+   "rating": 1905.76048
   },
   {
    "team": "England",
    "year": 2002,
-   "rating": 1940.56879
+   "rating": 1940.5938
   },
   {
    "team": "England",
    "year": 2003,
-   "rating": 1950.66304
+   "rating": 1950.68864
   },
   {
    "team": "England",
    "year": 2004,
-   "rating": 1973.61502
+   "rating": 1973.63715
   },
   {
    "team": "England",
    "year": 2005,
-   "rating": 1962.0444
+   "rating": 1962.05913
   },
   {
    "team": "England",
    "year": 2006,
-   "rating": 1968.94303
+   "rating": 1968.96555
   },
   {
    "team": "England",
    "year": 2007,
-   "rating": 1917.56795
+   "rating": 1917.58788
   },
   {
    "team": "England",
    "year": 2008,
-   "rating": 1999.18781
+   "rating": 1999.20693
   },
   {
    "team": "England",
    "year": 2009,
-   "rating": 1997.81679
+   "rating": 1997.83631
   },
   {
    "team": "England",
    "year": 2010,
-   "rating": 1943.68297
+   "rating": 1943.68972
   },
   {
    "team": "England",
    "year": 2011,
-   "rating": 1971.7121
+   "rating": 1971.71476
   },
   {
    "team": "England",
    "year": 2012,
-   "rating": 1971.34753
+   "rating": 1971.33766
   },
   {
    "team": "England",
    "year": 2013,
-   "rating": 1952.34079
+   "rating": 1952.32566
   },
   {
    "team": "England",
    "year": 2014,
-   "rating": 1952.31273
+   "rating": 1952.30399
   },
   {
    "team": "England",
    "year": 2015,
-   "rating": 1988.66164
+   "rating": 1988.65594
   },
   {
    "team": "England",
    "year": 2016,
-   "rating": 1958.25923
+   "rating": 1958.3734
   },
   {
    "team": "England",
    "year": 2017,
-   "rating": 1965.8102
+   "rating": 1965.87997
   },
   {
    "team": "England",
    "year": 2018,
-   "rating": 2006.30839
+   "rating": 2006.2094
   },
   {
    "team": "England",
    "year": 2019,
-   "rating": 2006.83865
+   "rating": 2006.8638
   },
   {
    "team": "England",
    "year": 2020,
-   "rating": 2010.49826
+   "rating": 2010.45458
   },
   {
    "team": "England",
    "year": 2021,
-   "rating": 2078.13265
+   "rating": 2077.90023
   },
   {
    "team": "England",
    "year": 2022,
-   "rating": 2027.63339
+   "rating": 2027.52923
   },
   {
    "team": "England",
    "year": 2023,
-   "rating": 2072.62426
+   "rating": 2072.49255
   },
   {
    "team": "England",
    "year": 2024,
-   "rating": 2060.23154
+   "rating": 2060.10672
   },
   {
    "team": "England",
    "year": 2025,
-   "rating": 2097.44189
+   "rating": 2097.31032
   },
   {
    "team": "England",
    "year": 2026,
-   "rating": 2244.4568
+   "rating": 2244.3826
   },
   {
    "team": "France",
    "year": 1990,
-   "rating": 1855.40119
+   "rating": 1855.39466
   },
   {
    "team": "France",
    "year": 1991,
-   "rating": 1923.91645
+   "rating": 1923.92289
   },
   {
    "team": "France",
    "year": 1992,
-   "rating": 1821.03357
+   "rating": 1821.07879
   },
   {
    "team": "France",
    "year": 1993,
-   "rating": 1819.26387
+   "rating": 1819.3047
   },
   {
    "team": "France",
    "year": 1994,
-   "rating": 1852.28124
+   "rating": 1852.16556
   },
   {
    "team": "France",
    "year": 1995,
-   "rating": 1901.91101
+   "rating": 1901.74869
   },
   {
    "team": "France",
    "year": 1996,
-   "rating": 1956.38127
+   "rating": 1956.31527
   },
   {
    "team": "France",
    "year": 1997,
-   "rating": 1957.97976
+   "rating": 1957.94845
   },
   {
    "team": "France",
    "year": 1998,
-   "rating": 2043.27794
+   "rating": 2043.30356
   },
   {
    "team": "France",
    "year": 1999,
-   "rating": 2010.56531
+   "rating": 2010.59031
   },
   {
    "team": "France",
    "year": 2000,
-   "rating": 2090.1711
+   "rating": 2090.20249
   },
   {
    "team": "France",
    "year": 2001,
-   "rating": 2110.28909
+   "rating": 2110.35545
   },
   {
    "team": "France",
    "year": 2002,
-   "rating": 1975.21082
+   "rating": 1975.28038
   },
   {
    "team": "France",
    "year": 2003,
-   "rating": 2054.96139
+   "rating": 2055.02239
   },
   {
    "team": "France",
    "year": 2004,
-   "rating": 1987.51406
+   "rating": 1987.56298
   },
   {
    "team": "France",
    "year": 2005,
-   "rating": 1978.3191
+   "rating": 1978.35377
   },
   {
    "team": "France",
    "year": 2006,
-   "rating": 2074.08636
+   "rating": 2074.11674
   },
   {
    "team": "France",
    "year": 2007,
-   "rating": 2025.11928
+   "rating": 2025.14651
   },
   {
    "team": "France",
    "year": 2008,
-   "rating": 1905.91287
+   "rating": 1905.93953
   },
   {
    "team": "France",
    "year": 2009,
-   "rating": 1904.64942
+   "rating": 1904.67008
   },
   {
    "team": "France",
    "year": 2010,
-   "rating": 1827.12643
+   "rating": 1827.1751
   },
   {
    "team": "France",
    "year": 2011,
-   "rating": 1861.25583
+   "rating": 1861.27701
   },
   {
    "team": "France",
    "year": 2012,
-   "rating": 1912.25083
+   "rating": 1912.24962
   },
   {
    "team": "France",
    "year": 2013,
-   "rating": 1907.30862
+   "rating": 1907.27881
   },
   {
    "team": "France",
    "year": 2014,
-   "rating": 2002.73582
+   "rating": 2002.7567
   },
   {
    "team": "France",
    "year": 2015,
-   "rating": 1989.51792
+   "rating": 1989.54591
   },
   {
    "team": "France",
    "year": 2016,
-   "rating": 2043.96609
+   "rating": 2043.52137
   },
   {
    "team": "France",
    "year": 2017,
-   "rating": 2024.40965
+   "rating": 2024.37026
   },
   {
    "team": "France",
    "year": 2018,
-   "rating": 2137.66669
+   "rating": 2137.55923
   },
   {
    "team": "France",
    "year": 2019,
-   "rating": 2092.16844
+   "rating": 2091.92817
   },
   {
    "team": "France",
    "year": 2020,
-   "rating": 2134.83623
+   "rating": 2134.68319
   },
   {
    "team": "France",
    "year": 2021,
-   "rating": 2148.36926
+   "rating": 2148.22249
   },
   {
    "team": "France",
    "year": 2022,
-   "rating": 2133.03083
+   "rating": 2132.90075
   },
   {
    "team": "France",
    "year": 2023,
-   "rating": 2163.25308
+   "rating": 2163.12647
   },
   {
    "team": "France",
    "year": 2024,
-   "rating": 2108.92688
+   "rating": 2108.78789
   },
   {
    "team": "France",
    "year": 2025,
-   "rating": 2113.73152
+   "rating": 2113.53925
   },
   {
    "team": "France",
    "year": 2026,
-   "rating": 2131.69539
+   "rating": 2131.68477
   },
   {
    "team": "Portugal",
    "year": 1990,
-   "rating": 1742.42105
+   "rating": 1742.41815
   },
   {
    "team": "Portugal",
    "year": 1991,
-   "rating": 1729.72798
+   "rating": 1729.72897
   },
   {
    "team": "Portugal",
    "year": 1992,
-   "rating": 1734.35179
+   "rating": 1734.35992
   },
   {
    "team": "Portugal",
    "year": 1993,
-   "rating": 1773.76749
+   "rating": 1773.78324
   },
   {
    "team": "Portugal",
    "year": 1994,
-   "rating": 1816.71831
+   "rating": 1816.73089
   },
   {
    "team": "Portugal",
    "year": 1995,
-   "rating": 1827.73893
+   "rating": 1827.76526
   },
   {
    "team": "Portugal",
    "year": 1996,
-   "rating": 1835.30828
+   "rating": 1835.34469
   },
   {
    "team": "Portugal",
    "year": 1997,
-   "rating": 1838.08683
+   "rating": 1838.12209
   },
   {
    "team": "Portugal",
    "year": 1998,
-   "rating": 1855.74624
+   "rating": 1855.76258
   },
   {
    "team": "Portugal",
    "year": 1999,
-   "rating": 1867.20722
+   "rating": 1867.21715
   },
   {
    "team": "Portugal",
    "year": 2000,
-   "rating": 1983.5566
+   "rating": 1983.5728
   },
   {
    "team": "Portugal",
    "year": 2001,
-   "rating": 1979.98055
+   "rating": 1980.01171
   },
   {
    "team": "Portugal",
    "year": 2002,
-   "rating": 1916.13527
+   "rating": 1916.15719
   },
   {
    "team": "Portugal",
    "year": 2003,
-   "rating": 1909.44159
+   "rating": 1909.46892
   },
   {
    "team": "Portugal",
    "year": 2004,
-   "rating": 1896.55292
+   "rating": 1896.57433
   },
   {
    "team": "Portugal",
    "year": 2005,
-   "rating": 1907.07824
+   "rating": 1907.09398
   },
   {
    "team": "Portugal",
    "year": 2006,
-   "rating": 1907.58528
+   "rating": 1907.60905
   },
   {
    "team": "Portugal",
    "year": 2007,
-   "rating": 1893.87081
+   "rating": 1893.89217
   },
   {
    "team": "Portugal",
    "year": 2008,
-   "rating": 1835.96062
+   "rating": 1835.98396
   },
   {
    "team": "Portugal",
    "year": 2009,
-   "rating": 1888.7759
+   "rating": 1888.79762
   },
   {
    "team": "Portugal",
    "year": 2010,
-   "rating": 1925.52807
+   "rating": 1925.52705
   },
   {
    "team": "Portugal",
    "year": 2011,
-   "rating": 1925.7413
+   "rating": 1925.73721
   },
   {
    "team": "Portugal",
    "year": 2012,
-   "rating": 1930.21487
+   "rating": 1930.19587
   },
   {
    "team": "Portugal",
    "year": 2013,
-   "rating": 1956.24491
+   "rating": 1956.2198
   },
   {
    "team": "Portugal",
    "year": 2014,
-   "rating": 1946.17176
+   "rating": 1946.18449
   },
   {
    "team": "Portugal",
    "year": 2015,
-   "rating": 1951.12189
+   "rating": 1951.13418
   },
   {
    "team": "Portugal",
    "year": 2016,
-   "rating": 1961.77128
+   "rating": 1961.65026
   },
   {
    "team": "Portugal",
    "year": 2017,
-   "rating": 2041.0342
+   "rating": 2040.84419
   },
   {
    "team": "Portugal",
    "year": 2018,
-   "rating": 2008.4985
+   "rating": 2008.24349
   },
   {
    "team": "Portugal",
    "year": 2019,
-   "rating": 2023.03717
+   "rating": 2023.12897
   },
   {
    "team": "Portugal",
    "year": 2020,
-   "rating": 2078.01876
+   "rating": 2078.06851
   },
   {
    "team": "Portugal",
    "year": 2021,
-   "rating": 2015.22695
+   "rating": 2015.42392
   },
   {
    "team": "Portugal",
    "year": 2022,
-   "rating": 2053.52248
+   "rating": 2053.52827
   },
   {
    "team": "Portugal",
    "year": 2023,
-   "rating": 2085.9253
+   "rating": 2086.07559
   },
   {
    "team": "Portugal",
    "year": 2024,
-   "rating": 2043.4371
+   "rating": 2043.46558
   },
   {
    "team": "Portugal",
    "year": 2025,
-   "rating": 2020.1679
+   "rating": 2020.15756
   },
   {
    "team": "Portugal",
    "year": 2026,
-   "rating": 2061.03348
+   "rating": 2061.22756
   },
   {
    "team": "Spain",
    "year": 1990,
-   "rating": 1925.4461
+   "rating": 1925.54511
   },
   {
    "team": "Spain",
    "year": 1991,
-   "rating": 1783.0856
+   "rating": 1783.15773
   },
   {
    "team": "Spain",
    "year": 1992,
-   "rating": 1785.70827
+   "rating": 1785.76261
   },
   {
    "team": "Spain",
    "year": 1993,
-   "rating": 1868.05378
+   "rating": 1868.06533
   },
   {
    "team": "Spain",
    "year": 1994,
-   "rating": 1949.44327
+   "rating": 1949.48276
   },
   {
    "team": "Spain",
    "year": 1995,
-   "rating": 1946.03173
+   "rating": 1946.07889
   },
   {
    "team": "Spain",
    "year": 1996,
-   "rating": 1966.52946
+   "rating": 1966.55582
   },
   {
    "team": "Spain",
    "year": 1997,
-   "rating": 1968.34564
+   "rating": 1968.36408
   },
   {
    "team": "Spain",
    "year": 1998,
-   "rating": 1924.18284
+   "rating": 1924.20705
   },
   {
    "team": "Spain",
    "year": 1999,
-   "rating": 1961.30496
+   "rating": 1961.31724
   },
   {
    "team": "Spain",
    "year": 2000,
-   "rating": 1922.54788
+   "rating": 1922.56361
   },
   {
    "team": "Spain",
    "year": 2001,
-   "rating": 1934.20255
+   "rating": 1934.21918
   },
   {
    "team": "Spain",
    "year": 2002,
-   "rating": 1979.14306
+   "rating": 1979.16942
   },
   {
    "team": "Spain",
    "year": 2003,
-   "rating": 1989.85257
+   "rating": 1989.87652
   },
   {
    "team": "Spain",
    "year": 2004,
-   "rating": 1953.53218
+   "rating": 1953.55473
   },
   {
    "team": "Spain",
    "year": 2005,
-   "rating": 1951.16687
+   "rating": 1951.19057
   },
   {
    "team": "Spain",
    "year": 2006,
-   "rating": 1891.64516
+   "rating": 1891.66075
   },
   {
    "team": "Spain",
    "year": 2007,
-   "rating": 1972.82609
+   "rating": 1972.84016
   },
   {
    "team": "Spain",
    "year": 2008,
-   "rating": 2110.64032
+   "rating": 2110.65738
   },
   {
    "team": "Spain",
    "year": 2009,
-   "rating": 2115.172
+   "rating": 2115.19617
   },
   {
    "team": "Spain",
    "year": 2010,
-   "rating": 2143.34436
+   "rating": 2143.34967
   },
   {
    "team": "Spain",
    "year": 2011,
-   "rating": 2146.38358
+   "rating": 2146.39056
   },
   {
    "team": "Spain",
    "year": 2012,
-   "rating": 2179.32634
+   "rating": 2179.2738
   },
   {
    "team": "Spain",
    "year": 2013,
-   "rating": 2138.79039
+   "rating": 2139.05994
   },
   {
    "team": "Spain",
    "year": 2014,
-   "rating": 1991.04521
+   "rating": 1991.16173
   },
   {
    "team": "Spain",
    "year": 2015,
-   "rating": 2038.7738
+   "rating": 2038.85535
   },
   {
    "team": "Spain",
    "year": 2016,
-   "rating": 2015.01449
+   "rating": 2014.3192
   },
   {
    "team": "Spain",
    "year": 2017,
-   "rating": 2069.59377
+   "rating": 2068.63115
   },
   {
    "team": "Spain",
    "year": 2018,
-   "rating": 2056.8988
+   "rating": 2056.35725
   },
   {
    "team": "Spain",
    "year": 2019,
-   "rating": 2072.55408
+   "rating": 2072.13656
   },
   {
    "team": "Spain",
    "year": 2020,
-   "rating": 2093.9032
+   "rating": 2093.65956
   },
   {
    "team": "Spain",
    "year": 2021,
-   "rating": 2079.18166
+   "rating": 2078.90845
   },
   {
    "team": "Spain",
    "year": 2022,
-   "rating": 2050.23852
+   "rating": 2050.08296
   },
   {
    "team": "Spain",
    "year": 2023,
-   "rating": 2079.5233
+   "rating": 2079.37441
   },
   {
    "team": "Spain",
    "year": 2024,
-   "rating": 2227.40912
+   "rating": 2227.28097
   },
   {
    "team": "Spain",
    "year": 2025,
-   "rating": 2224.81563
+   "rating": 2224.72178
   },
   {
    "team": "Spain",
    "year": 2026,
-   "rating": 2317.85218
+   "rating": 2318.15725
   },
   {
    "team": "Switzerland",
    "year": 1990,
-   "rating": 1699.38496
+   "rating": 1699.38856
   },
   {
    "team": "Switzerland",
    "year": 1991,
-   "rating": 1755.11422
+   "rating": 1755.12811
   },
   {
    "team": "Switzerland",
    "year": 1992,
-   "rating": 1786.07362
+   "rating": 1786.09179
   },
   {
    "team": "Switzerland",
    "year": 1993,
-   "rating": 1808.6556
+   "rating": 1808.67523
   },
   {
    "team": "Switzerland",
    "year": 1994,
-   "rating": 1834.90826
+   "rating": 1835.01814
   },
   {
    "team": "Switzerland",
    "year": 1995,
-   "rating": 1799.41916
+   "rating": 1799.51037
   },
   {
    "team": "Switzerland",
    "year": 1996,
-   "rating": 1685.02949
+   "rating": 1685.09214
   },
   {
    "team": "Switzerland",
    "year": 1997,
-   "rating": 1639.5118
+   "rating": 1639.55878
   },
   {
    "team": "Switzerland",
    "year": 1998,
-   "rating": 1632.4245
+   "rating": 1632.47133
   },
   {
    "team": "Switzerland",
    "year": 1999,
-   "rating": 1698.4201
+   "rating": 1698.4558
   },
   {
    "team": "Switzerland",
    "year": 2000,
-   "rating": 1691.97996
+   "rating": 1692.00587
   },
   {
    "team": "Switzerland",
    "year": 2001,
-   "rating": 1639.78161
+   "rating": 1639.79919
   },
   {
    "team": "Switzerland",
    "year": 2002,
-   "rating": 1693.87187
+   "rating": 1693.88881
   },
   {
    "team": "Switzerland",
    "year": 2003,
-   "rating": 1717.23913
+   "rating": 1717.25687
   },
   {
    "team": "Switzerland",
    "year": 2004,
-   "rating": 1687.21842
+   "rating": 1687.23304
   },
   {
    "team": "Switzerland",
    "year": 2005,
-   "rating": 1780.06567
+   "rating": 1780.08677
   },
   {
    "team": "Switzerland",
    "year": 2006,
-   "rating": 1859.62464
+   "rating": 1859.65222
   },
   {
    "team": "Switzerland",
    "year": 2007,
-   "rating": 1829.60748
+   "rating": 1829.65462
   },
   {
    "team": "Switzerland",
    "year": 2008,
-   "rating": 1808.51906
+   "rating": 1808.55453
   },
   {
    "team": "Switzerland",
    "year": 2009,
-   "rating": 1806.49838
+   "rating": 1806.52733
   },
   {
    "team": "Switzerland",
    "year": 2010,
-   "rating": 1768.6748
+   "rating": 1768.69327
   },
   {
    "team": "Switzerland",
    "year": 2011,
-   "rating": 1775.79447
+   "rating": 1775.80352
   },
   {
    "team": "Switzerland",
    "year": 2012,
-   "rating": 1844.11913
+   "rating": 1844.12406
   },
   {
    "team": "Switzerland",
    "year": 2013,
-   "rating": 1867.70555
+   "rating": 1867.69648
   },
   {
    "team": "Switzerland",
    "year": 2014,
-   "rating": 1820.11932
+   "rating": 1820.12795
   },
   {
    "team": "Switzerland",
    "year": 2015,
-   "rating": 1839.78075
+   "rating": 1839.78387
   },
   {
    "team": "Switzerland",
    "year": 2016,
-   "rating": 1889.12117
+   "rating": 1887.74194
   },
   {
    "team": "Switzerland",
    "year": 2017,
-   "rating": 1898.93808
+   "rating": 1897.89135
   },
   {
    "team": "Switzerland",
    "year": 2018,
-   "rating": 1964.91845
+   "rating": 1964.38128
   },
   {
    "team": "Switzerland",
    "year": 2019,
-   "rating": 1945.60706
+   "rating": 1945.24793
   },
   {
    "team": "Switzerland",
    "year": 2020,
-   "rating": 1939.85177
+   "rating": 1939.62151
   },
   {
    "team": "Switzerland",
    "year": 2021,
-   "rating": 1995.54925
+   "rating": 1995.36552
   },
   {
    "team": "Switzerland",
    "year": 2022,
-   "rating": 1935.76694
+   "rating": 1935.69058
   },
   {
    "team": "Switzerland",
    "year": 2023,
-   "rating": 1846.96378
+   "rating": 1846.8424
   },
   {
    "team": "Switzerland",
    "year": 2024,
-   "rating": 1867.51779
+   "rating": 1867.42518
   },
   {
    "team": "Switzerland",
    "year": 2025,
-   "rating": 1951.60709
+   "rating": 1949.90014
   },
   {
    "team": "Switzerland",
    "year": 2026,
-   "rating": 2039.8393
+   "rating": 2039.26177
   },
   {
    "team": "Venezuela",
    "year": 1991,
-   "rating": 1239.78603
+   "rating": 1239.71693
   },
   {
    "team": "Venezuela",
    "year": 1993,
-   "rating": 1276.00967
+   "rating": 1275.95937
   },
   {
    "team": "Venezuela",
    "year": 1994,
-   "rating": 1275.01592
+   "rating": 1274.96581
   },
   {
    "team": "Venezuela",
    "year": 1995,
-   "rating": 1265.80244
+   "rating": 1265.77656
   },
   {
    "team": "Venezuela",
    "year": 1996,
-   "rating": 1294.75506
+   "rating": 1294.73075
   },
   {
    "team": "Venezuela",
    "year": 1997,
-   "rating": 1277.59461
+   "rating": 1277.57294
   },
   {
    "team": "Venezuela",
    "year": 1999,
-   "rating": 1325.58011
+   "rating": 1325.56725
   },
   {
    "team": "Venezuela",
    "year": 2000,
-   "rating": 1374.01245
+   "rating": 1374.02343
   },
   {
    "team": "Venezuela",
    "year": 2001,
-   "rating": 1542.11113
+   "rating": 1542.14708
   },
   {
    "team": "Venezuela",
    "year": 2002,
-   "rating": 1586.85185
+   "rating": 1586.89362
   },
   {
    "team": "Venezuela",
    "year": 2003,
-   "rating": 1636.00923
+   "rating": 1636.03515
   },
   {
    "team": "Venezuela",
    "year": 2004,
-   "rating": 1628.81968
+   "rating": 1628.87731
   },
   {
    "team": "Venezuela",
    "year": 2005,
-   "rating": 1613.75047
+   "rating": 1613.8303
   },
   {
    "team": "Venezuela",
    "year": 2006,
-   "rating": 1635.30152
+   "rating": 1635.37748
   },
   {
    "team": "Venezuela",
    "year": 2007,
-   "rating": 1692.08109
+   "rating": 1692.1479
   },
   {
    "team": "Venezuela",
    "year": 2008,
-   "rating": 1690.84881
+   "rating": 1690.8978
   },
   {
    "team": "Venezuela",
    "year": 2009,
-   "rating": 1755.52461
+   "rating": 1755.57535
   },
   {
    "team": "Venezuela",
    "year": 2010,
-   "rating": 1735.03199
+   "rating": 1735.0759
   },
   {
    "team": "Venezuela",
    "year": 2011,
-   "rating": 1769.24201
+   "rating": 1769.2949
   },
   {
    "team": "Venezuela",
    "year": 2012,
-   "rating": 1763.67503
+   "rating": 1763.71901
   },
   {
    "team": "Venezuela",
    "year": 2013,
-   "rating": 1756.22627
+   "rating": 1756.26041
   },
   {
    "team": "Venezuela",
    "year": 2014,
-   "rating": 1736.66116
+   "rating": 1722.26104
   },
   {
    "team": "Venezuela",
    "year": 2015,
-   "rating": 1664.7682
+   "rating": 1656.03484
   },
   {
    "team": "Venezuela",
    "year": 2016,
-   "rating": 1728.06842
+   "rating": 1723.24231
   },
   {
    "team": "Venezuela",
    "year": 2017,
-   "rating": 1789.16634
+   "rating": 1785.51415
   },
   {
    "team": "Venezuela",
    "year": 2018,
-   "rating": 1815.2314
+   "rating": 1812.17682
   },
   {
    "team": "Venezuela",
    "year": 2019,
-   "rating": 1900.70253
+   "rating": 1898.82341
   },
   {
    "team": "Venezuela",
    "year": 2020,
-   "rating": 1870.56828
+   "rating": 1868.94644
   },
   {
    "team": "Venezuela",
    "year": 2021,
-   "rating": 1742.54601
+   "rating": 1741.53681
   },
   {
    "team": "Venezuela",
    "year": 2022,
-   "rating": 1753.22626
+   "rating": 1752.46464
   },
   {
    "team": "Venezuela",
    "year": 2023,
-   "rating": 1833.92822
+   "rating": 1833.32218
   },
   {
    "team": "Venezuela",
    "year": 2024,
-   "rating": 1823.40876
+   "rating": 1822.95957
   },
   {
    "team": "Venezuela",
    "year": 2025,
-   "rating": 1793.42516
+   "rating": 1793.08098
   },
   {
    "team": "Venezuela",
    "year": 2026,
-   "rating": 1804.801
+   "rating": 1804.69182
   }
  ],
  "passports": [
@@ -14582,6 +14582,13 @@
    "laureates": 5
   },
   {
+   "birth_iso3": "FRA",
+   "birth_country": "France",
+   "organization_iso3": "USA",
+   "organization_country": "USA",
+   "laureates": 4
+  },
+  {
    "birth_iso3": "DEU",
    "birth_country": "Germany",
    "organization_iso3": "CHE",
@@ -14605,13 +14612,6 @@
   {
    "birth_iso3": "ITA",
    "birth_country": "Italy",
-   "organization_iso3": "USA",
-   "organization_country": "USA",
-   "laureates": 4
-  },
-  {
-   "birth_iso3": "AUT",
-   "birth_country": "Austria",
    "organization_iso3": "USA",
    "organization_country": "USA",
    "laureates": 4
@@ -19855,11 +19855,11 @@
   },
   {
    "source": "International football results",
-   "rows": 50099,
+   "rows": 50093,
    "countries": 233,
    "first_year": 1872,
    "last_year": 2026,
-   "mapped_share": 0.94419
+   "mapped_share": 0.94418
   },
   {
    "source": "Olympic results",
@@ -20028,7 +20028,7 @@
     },
     "url": "https://raw.githubusercontent.com/open-numbers/ddf--gapminder--fasttrack/master",
     "license": "CC BY 4.0",
-    "loaded_at": "2026-11-22 17:27:45"
+    "loaded_at": "2026-12-05 15:00:31"
    },
    {
     "source": "gapminder",
@@ -20042,7 +20042,7 @@
     },
     "url": "https://raw.githubusercontent.com/open-numbers/ddf--gapminder--fasttrack/master",
     "license": "CC BY 4.0",
-    "loaded_at": "2026-11-22 17:27:45"
+    "loaded_at": "2026-12-05 15:00:31"
    },
    {
     "source": "wdi",
@@ -20078,7 +20078,7 @@
     },
     "url": "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master",
     "license": "CC BY 4.0",
-    "loaded_at": "2026-11-22 17:27:47"
+    "loaded_at": "2026-12-05 15:00:33"
    },
    {
     "source": "owid_co2",
@@ -20092,7 +20092,7 @@
     },
     "url": "https://raw.githubusercontent.com/owid/co2-data/master",
     "license": "CC BY 4.0",
-    "loaded_at": "2026-11-22 17:27:49"
+    "loaded_at": "2026-12-05 15:00:33"
    },
    {
     "source": "owid_energy",
@@ -20106,21 +20106,21 @@
     },
     "url": "https://raw.githubusercontent.com/owid/energy-data/master",
     "license": "CC BY 4.0",
-    "loaded_at": "2026-11-22 17:27:50"
+    "loaded_at": "2026-12-05 15:00:35"
    },
    {
     "source": "football",
     "table": "football",
-    "rows": 50099,
+    "rows": 50093,
     "files": [
      "results.csv"
     ],
     "sha256": {
-     "results.csv": "d223b0dcc1d716ad8b70e6de52a614fedae331a27ac6777599af40c25eadb861"
+     "results.csv": "c1773d3e75629ceaa8215f09173f00a9053c04ecfb6bd1beb0b76080b1528dfb"
     },
     "url": "https://raw.githubusercontent.com/martj42/international_results/master",
     "license": "CC0 1.0",
-    "loaded_at": "2026-11-22 17:27:51"
+    "loaded_at": "2026-12-05 15:00:35"
    },
    {
     "source": "olympics",
@@ -20134,7 +20134,7 @@
     },
     "url": "https://raw.githubusercontent.com/KeithGalli/Olympics-Dataset/master",
     "license": "MIT (repository); results are public facts",
-    "loaded_at": "2026-11-22 17:27:51"
+    "loaded_at": "2026-12-05 15:00:36"
    },
    {
     "source": "eurovision",
@@ -20148,7 +20148,7 @@
     },
     "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2022/2022-05-17",
     "license": "Public facts, cited",
-    "loaded_at": "2026-11-22 17:27:53"
+    "loaded_at": "2026-12-05 15:00:36"
    },
    {
     "source": "nobel",
@@ -20162,7 +20162,7 @@
     },
     "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2019/2019-05-14",
     "license": "CC0 (Nobel Prize data)",
-    "loaded_at": "2026-11-22 17:27:54"
+    "loaded_at": "2026-12-05 15:00:37"
    },
    {
     "source": "passports",
@@ -20176,7 +20176,7 @@
     },
     "url": "https://raw.githubusercontent.com/imorte/passport-index-data/main",
     "license": "MIT",
-    "loaded_at": "2026-11-22 17:27:54"
+    "loaded_at": "2026-12-05 15:00:37"
    },
    {
     "source": "bigmac",
@@ -20190,7 +20190,7 @@
     },
     "url": "https://raw.githubusercontent.com/TheEconomist/big-mac-data/master",
     "license": "CC BY 4.0",
-    "loaded_at": "2026-11-22 17:27:54"
+    "loaded_at": "2026-12-05 15:00:37"
    },
    {
     "source": "countries",
@@ -20204,10 +20204,10 @@
     },
     "url": "https://raw.githubusercontent.com/mledoze/countries/master",
     "license": "ODbL 1.0",
-    "loaded_at": "2026-11-22 17:27:55"
+    "loaded_at": "2026-12-05 15:00:37"
    }
   ],
-  "rows_landed": 982692,
+  "rows_landed": 982686,
   "dbt": {
    "models": 37,
    "seeds": 2,
@@ -20215,6 +20215,6 @@
    "passed": 83,
    "nodes": 83
   },
-  "runtime_s": 40.1
+  "runtime_s": 17.9
  }
 }
