@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "0 6 5 * *"   # 5th of each month
   workflow_dispatch:
+    inputs:
+      approved_football_sha256:
+        description: Exact candidate SHA256 approving historical revisions
+        required: false
+        type: string
+
+concurrency:
+  group: connected-world-refresh
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -19,8 +28,19 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Extract, build and test, publish
-        run: python -m pipeline all --refresh
+      - run: python -m unittest scripts.test_football_regression
+      - name: Extract sources
+        run: python -m pipeline extract --refresh
+      - name: Reconcile historical football records
+        env:
+          APPROVED_SHA: ${{ inputs.approved_football_sha256 }}
+        run: |
+          ref=$(git ls-remote https://github.com/martj42/international_results.git refs/heads/master | cut -f1)
+          python scripts/check_football_regression.py --candidate-ref "$ref" --approved-sha256 "$APPROVED_SHA"
+      - name: Build and test
+        run: python -m pipeline transform
+      - name: Export
+        run: python -m pipeline export
         env:
           DBT_SEND_ANONYMOUS_USAGE_STATS: "False"
       - name: Commit the refreshed export
